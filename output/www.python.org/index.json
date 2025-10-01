@@ -1,0 +1,266 @@
+{
+  "summary": {
+    "root_url": "https://www.python.org",
+    "pages_saved": 50,
+    "output_dir": "output\\www.python.org",
+    "elapsed_sec": 11.24,
+    "max_pages": 50,
+    "respect_robots": true,
+    "robots_allow": 0,
+    "robots_disallow": 2,
+    "effective_delay": 0.1,
+    "content_format": "text/plain"
+  },
+  "pages": [
+    {
+      "url": "https://www.python.org",
+      "file": "index.txt",
+      "sha256": "3907d9ed63b435db5e379433c2de3a0f56feb8d16e7fb2cc363bdf42e99324aa"
+    },
+    {
+      "url": "https://www.python.org/",
+      "file": "index.txt",
+      "sha256": "3907d9ed63b435db5e379433c2de3a0f56feb8d16e7fb2cc363bdf42e99324aa"
+    },
+    {
+      "url": "https://www.python.org/psf/",
+      "file": "psf.txt",
+      "sha256": "62bc95cb6649cf5daad93e66d38bc11686df2d66629441117580132f4150d690"
+    },
+    {
+      "url": "https://www.python.org/jobs/",
+      "file": "jobs.txt",
+      "sha256": "f9b32bc4b38e748cdd32acf0e153ec99c2f0c08a117ec0e52dee8fd4e1f56423"
+    },
+    {
+      "url": "https://www.python.org/community/",
+      "file": "community.txt",
+      "sha256": "0a461ac92e8c8f90496a8f4dbf962fc8552823e6900510e29977f38bf17b0df9"
+    },
+    {
+      "url": "https://www.python.org/community/irc/",
+      "file": "community\\irc.txt",
+      "sha256": "758ba57b98bb71889a05a7037286d965fc390f8e1ce9510ad876b89b5e284dc2"
+    },
+    {
+      "url": "https://www.python.org/about/",
+      "file": "about.txt",
+      "sha256": "a8b31c9e8cc332ec4e8e86091134d56042a066cee59101a8d6ddf95f098197a7"
+    },
+    {
+      "url": "https://www.python.org/about/apps/",
+      "file": "about\\apps.txt",
+      "sha256": "c01a11822411518ba0894c641182c381892cd41f60b96f00d0554ef853d61899"
+    },
+    {
+      "url": "https://www.python.org/about/quotes/",
+      "file": "about\\quotes.txt",
+      "sha256": "7a2306b0effed33635ccd15dcda85d0ab40a733783cf94948e1b103bd56d4186"
+    },
+    {
+      "url": "https://www.python.org/about/gettingstarted/",
+      "file": "about\\gettingstarted.txt",
+      "sha256": "626254ee154762c24b285183b57bb828da35c658a42c2c46c254a8ae667b8ece"
+    },
+    {
+      "url": "https://www.python.org/about/help/",
+      "file": "about\\help.txt",
+      "sha256": "41d3cb6f576c838007d9b2716e09d8656b43d6c89d1032382d62114c8ee4e715"
+    },
+    {
+      "url": "https://www.python.org/downloads/",
+      "file": "downloads.txt",
+      "sha256": "b6c31f35a39590d87ac64896d93bbab831f9f2f518d72ab5e4498c94020e5327"
+    },
+    {
+      "url": "https://www.python.org/downloads/source/",
+      "file": "downloads\\source.txt",
+      "sha256": "68d72c83c7b8e5fa74d70bd40abe73ff2422f2f18b590bcfd68c757fb1fc1512"
+    },
+    {
+      "url": "https://www.python.org/downloads/windows/",
+      "file": "downloads\\windows.txt",
+      "sha256": "7ffeea41fa3c373f523ff1b643204ec07a9856154002717b781af9c23056ebf5"
+    },
+    {
+      "url": "https://www.python.org/downloads/macos/",
+      "file": "downloads\\macos.txt",
+      "sha256": "d4d39a2d38434937fce0ba5b6becc42b040bd753f86213a8e189ae674a133f95"
+    },
+    {
+      "url": "https://www.python.org/downloads/android/",
+      "file": "downloads\\android.txt",
+      "sha256": "ed21707ef57805212c851a588a6c9204af00bd5953be72de3771c62149a3983d"
+    },
+    {
+      "url": "https://www.python.org/download/other/",
+      "file": "download\\other.txt",
+      "sha256": "79db69717c9a7559593cf22e6265492145d38a07cc83bbc243160a3c2bd09b0e"
+    },
+    {
+      "url": "https://www.python.org/download/alternatives",
+      "file": "download\\alternatives.txt",
+      "sha256": "01c3d4b11b25004e945b9fa3822eaa185dd479c88763515b0394f1dd7c29d084"
+    },
+    {
+      "url": "https://www.python.org/doc/",
+      "file": "doc.txt",
+      "sha256": "a8b10496754146ad79082418748bef5d92d262b694c4e9efbec050db0487cab4"
+    },
+    {
+      "url": "https://www.python.org/doc/av",
+      "file": "doc\\av.txt",
+      "sha256": "7e36d71826ea7dea3a5f857a67afdfcf4723044f76febc4cc85460f1f72842f6"
+    },
+    {
+      "url": "https://www.python.org/doc/essays/",
+      "file": "doc\\essays.txt",
+      "sha256": "e3d78f692d7095689d63417ff56f33f5f15497ccd3e110aadb2ba1ea2e9367f8"
+    },
+    {
+      "url": "https://www.python.org/community/diversity/",
+      "file": "community\\diversity.txt",
+      "sha256": "01f3639ef1eabdb9a0a5b0a99d83b04954babcff671f6b27a9945f7d34576c1b"
+    },
+    {
+      "url": "https://www.python.org/community/lists/",
+      "file": "community\\lists.txt",
+      "sha256": "a2e0fd2e5c27cf915ef28bc195f7d681c4ec30cf0f4469382e8fa6711ffca848"
+    },
+    {
+      "url": "https://www.python.org/community/forums/",
+      "file": "community\\forums.txt",
+      "sha256": "0659e761c49d527ea84e2565b9f7a38f6a83a5e5857926c787975294ee00b616"
+    },
+    {
+      "url": "https://www.python.org/psf/annual-report/2024/",
+      "file": "psf\\annual-report\\2024.txt",
+      "sha256": "deccaa2e760988e228c4f15097c7dffe84f80b1305673cc75351830427f8f547"
+    },
+    {
+      "url": "https://www.python.org/community/workshops/",
+      "file": "community\\workshops.txt",
+      "sha256": "058a01c9a1b631c3ee5eb757322ed34b98409d372a2cf30940793e88f25142ef"
+    },
+    {
+      "url": "https://www.python.org/community/sigs/",
+      "file": "community\\sigs.txt",
+      "sha256": "af2d4b0e9b2bacc6a4d1db0d0b7e32cff1ed9dfc6bda2c21823d7f2708dae8aa"
+    },
+    {
+      "url": "https://www.python.org/community/logos/",
+      "file": "community\\logos.txt",
+      "sha256": "6f5442cdb39e7ef72aa5b08a2cead95480ee3e916510520562a655f1b6b5f345"
+    },
+    {
+      "url": "https://www.python.org/psf/conduct/",
+      "file": "psf\\conduct.txt",
+      "sha256": "c14ef1cf4920f2d02a2e37d52a173ac021b0c34d422c56237877bbac9efe600d"
+    },
+    {
+      "url": "https://www.python.org/community/awards",
+      "file": "community\\awards.txt",
+      "sha256": "1e30b63b659702bb8bbd3fd2f74776ea781a5c6a40cda526085a00be03aa7bba"
+    },
+    {
+      "url": "https://www.python.org/psf/get-involved/",
+      "file": "psf\\get-involved.txt",
+      "sha256": "8b86643daeaed9d989b25c24b47fbdb7c13f986f2a1ef6d22cd6d96fac1d802f"
+    },
+    {
+      "url": "https://www.python.org/psf/community-stories/",
+      "file": "psf\\community-stories.txt",
+      "sha256": "5500529809fb9ff54af482a12f82b4c8e4d4e1059b7d6d50618a2a7cd22b4858"
+    },
+    {
+      "url": "https://www.python.org/success-stories/",
+      "file": "success-stories.txt",
+      "sha256": "3c1d741f0a78ba0c49726138c9bad7b499d205e9c4270f9682d80b30130476fb"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/arts/",
+      "file": "success-stories\\category\\arts.txt",
+      "sha256": "2cc82fbe07a3e21ec12ccaa31df90d730f3a8f649252326e8b0478cbdb84b7d9"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/business/",
+      "file": "success-stories\\category\\business.txt",
+      "sha256": "394276a45cf5795f41e0374d71da1205611f1ac5c80ba2fe97e57e7dfc2a6416"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/education/",
+      "file": "success-stories\\category\\education.txt",
+      "sha256": "ef656ab587a02979d5f1de457ab620412fa2f48d7045ea0a8878d8c48b9d00ad"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/engineering/",
+      "file": "success-stories\\category\\engineering.txt",
+      "sha256": "562b9ad8900b7da6e6be21e937a67b705a42b32478c9c3577d7b5d0d80929c15"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/government/",
+      "file": "success-stories\\category\\government.txt",
+      "sha256": "d661e1ca5f2cf94c59e7a1899d381eb150123c1e27be0e4c0bfff1e1a9c01641"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/scientific/",
+      "file": "success-stories\\category\\scientific.txt",
+      "sha256": "6bcfd20cece955937addce2d9059c1aabad6fb5bd65f336b584a3d5701b830b0"
+    },
+    {
+      "url": "https://www.python.org/success-stories/category/software-development/",
+      "file": "success-stories\\category\\software-development.txt",
+      "sha256": "82f87af2a443259c6900b2c39bbbdac73a59bb52638c0e4642b5278c6d9b6abd"
+    },
+    {
+      "url": "https://www.python.org/blogs/",
+      "file": "blogs.txt",
+      "sha256": "1d5a72a9b42c582a2f360f690c54ebc29c0ae298ab25cba482698382817b0c21"
+    },
+    {
+      "url": "https://www.python.org/psf/newsletter/",
+      "file": "psf\\newsletter.txt",
+      "sha256": "d6e85a1b0ffe371d65f4bdb01987e46c2384e9d515eb2e80b39310194062d139"
+    },
+    {
+      "url": "https://www.python.org/events/",
+      "file": "events.txt",
+      "sha256": "959bdd77d8eb987007cd80200bf760d70061641e79f5addac4afed073919038e"
+    },
+    {
+      "url": "https://www.python.org/events/python-events/",
+      "file": "events\\python-events.txt",
+      "sha256": "81b440c4ef948faa0a881739f293e83ed8f273616312948fe724be7bba571469"
+    },
+    {
+      "url": "https://www.python.org/events/python-user-group/",
+      "file": "events\\python-user-group.txt",
+      "sha256": "04fdc09c1dac5e9e99a91e868dc37a14ef637acabc5745517d1b4259ebaea157"
+    },
+    {
+      "url": "https://www.python.org/events/python-events/past/",
+      "file": "events\\python-events\\past.txt",
+      "sha256": "d51c4c82f4ea505c38175715f6741ce5e0449ff3cc7f8d0d6a2390c432ca2ea7"
+    },
+    {
+      "url": "https://www.python.org/events/python-user-group/past/",
+      "file": "events\\python-user-group\\past.txt",
+      "sha256": "ffaa21fa662b09a8a10acc1c20f9ce3ee454477d0cd9692ea3acd89cd3658722"
+    },
+    {
+      "url": "https://www.python.org/shell/",
+      "file": "shell.txt",
+      "sha256": "4a37317c4b5e8dc07e28d1aa9d396a9a2732994c0dad2a896d77bfa4fa757edb"
+    },
+    {
+      "url": "https://www.python.org/downloads/release/python-3137/",
+      "file": "downloads\\release\\python-3137.txt",
+      "sha256": "ef2243fa16d9a27bd9fb0ca80dca569686c8c03f72197376a45d512b693ac283"
+    },
+    {
+      "url": "https://www.python.org/events/calendars/",
+      "file": "events\\calendars.txt",
+      "sha256": "4e9eec83c2c2f5d10e09f87b4b20339589f082b93dc249a40ffccc10979179d6"
+    }
+  ]
+}

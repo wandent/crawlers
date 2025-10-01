@@ -1,0 +1,430 @@
+Our Events | Python.org
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Upcoming Events
+PyCon Estonia 2025
+02 Oct.
+2025
+–
+            03 Oct.
+2025
+Tallinn, Estonia
+PyCon Nigeria 2025
+02 Oct.
+2025
+–
+            04 Oct.
+2025
+Lagos, Nigeria
+Django Girls Aba
+04 Oct.
+2025
+2025
+Aba, Abia State, Nigeria
+Taller gratuito de programación enfocado en las mujeres — Django Girls Cali 2025
+04 Oct.
+2025
+2025
+Cali, Colombia
+Python-Driven E-Commerce Forum 2025
+06 Oct.
+2025
+–
+            08 Oct.
+2025
+Online
+Wagtail Space 2025
+08 Oct.
+2025
+–
+            10 Oct.
+2025
+Online
+PyCon Africa 2025
+08 Oct.
+2025
+–
+            12 Oct.
+2025
+Johannesburg, South Africa
+PyCon Hong Kong 2025
+11 Oct.
+2025
+–
+            12 Oct.
+2025
+Kowloon, Hong Kong
+Plone Conference 2025
+13 Oct.
+2025
+–
+            19 Oct.
+2025
+Jyväskylä, Finland
+EARL 2025
+14 Oct.
+2025
+–
+            16 Oct.
+2025
+Brighton, UK
+Workshop: Creating Python Communities
+15 Oct.
+2025
+2025
+Bakau, The Gambia
+Swiss Python Summit 2025
+16 Oct.
+2025
+–
+            17 Oct.
+2025
+Rapperswil, Switzerland
+PyCon NL 2025
+16 Oct.
+2025
+2025
+Utrecht, The Netherlands
+PyCon Finland 2025
+17 Oct.
+2025
+2025
+Jyväskylä, Finland
+PyConES 2025
+17 Oct.
+2025
+–
+            19 Oct.
+2025
+Sevilla, Spain
+PyCon Thailand 2025
+17 Oct.
+2025
+–
+            18 Oct.
+2025
+Bangkok, Thailand
+PyBay 2025
+18 Oct.
+2025
+–
+            19 Oct.
+2025
+San Francisco, CA, USA
+Python Brasil 2025
+21 Oct.
+2025
+–
+            27 Oct.
+2025
+Sao Paulo, Brazil
+PyTorch Conference 2025
+22 Oct.
+2025
+–
+            23 Oct.
+2025
+San Francisco, USA
+Taller de programación para mujeres — Django Girls Santa Marta 2025
+25 Oct.
+2025
+2025
+Santa Marta, Colombia
+PyCon Davao 2025
+25 Oct.
+2025
+–
+            26 Oct.
+2025
+Davao City, Philippines
+PyCon Sweden
+30 Oct.
+2025
+–
+            31 Oct.
+2025
+Clarion Hotel Skanstull, Stockholm, Sweden
+PyCon FR 2025
+30 Oct.
+2025
+–
+            02 Nov.
+2025
+Lyon, France
+JupyterCon 2025
+03 Nov.
+2025
+–
+            05 Nov.
+2025
+San Diego, USA
+Python Kino-Barcamp Südost
+14 Nov.
+2025
+–
+            16 Nov.
+2025
+Peißenberg, Germany
+PyCon Wroclaw 2025
+15 Nov.
+2025
+2025
+Concordia Design Wrocław I Wynajem biur I Centrum Konferencyjno - Eventowe, wyspa Słodowa 7, 50-266 Wrocław, Poland
+PyCon Ireland 2025
+15 Nov.
+2025
+–
+            16 Nov.
+2025
+Dublin, Ireland
+XtremePython 2025
+18 Nov.
+2025
+2025
+online
+DELSU Tech Invasion 3.0
+19 Nov.
+2025
+–
+            20 Nov.
+2025
+Abraka, Nigeria
+Python Meeting Düsseldorf
+14 Jan.
+2026
+2026
+5pm UTC
+                 – 8pm
+                    UTC
+Düsseldorf, Germany
+PyCascades 2026
+20 March
+2026
+–
+            21 March
+2026
+Vancouver, British Columbia, Canada
+PyCon DE & PyData 2026
+13 April
+2026
+–
+            17 April
+2026
+Darmstadt, Germany
+Python Meeting Düsseldorf
+22 April
+2026
+2026
+4pm UTC
+                 – 7pm
+                    UTC
+Düsseldorf, Germany
+PyCon Italia 2026
+27 May
+2026
+–
+            30 May
+2026
+Bologna, Italy
+PyCon AU 2026
+26 Aug.
+2026
+–
+            30 Aug.
+2026
+Brisbane, Australia
+You just missed...
+Yaounde - Creating Python Communities and outreach
+01 Oct.
+2025
+2025
+Yaounde, Cameroon
+PyData Paris 2025
+30 Sept.
+2025
+–
+            01 Oct.
+2025
+Paris, France
+Python Events Calendars
+For Python events near you, please have a look at the
+Python events map
+.
+The Python events calendars are maintained by the
+events calendar team
+.
+Please see the
+events calendar project page
+for details on how to
+submit events
+,
+subscribe to the calendars
+, get
+Twitter feeds
+or embed them.
+Thank you.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

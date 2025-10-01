@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "root_url": "https://example.com",
+    "pages_saved": 1,
+    "output_dir": "output\\example.com",
+    "elapsed_sec": 0.8,
+    "max_pages": 1,
+    "respect_robots": true,
+    "robots_allow": 0,
+    "robots_disallow": 0,
+    "effective_delay": 0.1,
+    "content_format": "text/plain"
+  },
+  "pages": [
+    {
+      "url": "https://example.com",
+      "file": "index.txt",
+      "sha256": "56ded4b5f435c357fe3ca2c7f46013493fb140e88f9f1a0ea14ee7b05b5e5b93"
+    }
+  ]
+}

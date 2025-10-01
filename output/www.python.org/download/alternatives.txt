@@ -1,0 +1,215 @@
+Alternative Python Implementations | Python.org
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Alternative Python Implementations
+This site hosts the "traditional" implementation of Python (nicknamed CPython).
+A number of alternative implementations are available as well, namely
+PyPy
+(a
+fast
+implementation of Python with a JIT compiler)
+IronPython
+(Python running on .NET)
+MicroPython
+(Python running on microcontrollers and
+in the Web browser
+)
+Stackless Python
+(a branch of CPython supporting microthreads)
+Jython
+(Python running on the Java Virtual
+Machine)
+Other parties have re-packaged CPython.  These re-packagings often
+include more libraries or are specialized for a particular application:
+Anaconda Python
+(a full Python distribution for data management, analysis and visualization of
+large data sets)
+ActiveState ActivePython
+(commercial and community versions, including scientific computing modules)
+Nuitka
+(a compiler that packages user code with CPython into a static binary for improved performance and IP protection)
+pyodide
+(a Python distribution for the browser and Node.js based on WebAssembly)
+winpython
+(WinPython is a portable scientific Python distribution for Windows)
+pythonxy
+(Scientific-oriented Python Distribution based on Qt and Spyder)
+Conceptive Python SDK
+(targets
+business, desktop and database applications)
+PyIMSL Studio
+(a commercial distribution for numerical analysis â free for non-commercial
+use)
+eGenix PyRun
+(a portable
+Python runtime, complete with stdlib, frozen into a single 3.5MB - 13MB executable file)
+If you want to host and run Python in the cloud, these implementations may be right for you:
+PythonAnywhere
+(freemium hosted Python installation which lets you run Python in the browser, e.g. for tutorials, showcases, etc.)
+The PSF
+The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

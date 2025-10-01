@@ -1,0 +1,210 @@
+The Python Logo | Python Software Foundation
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Mission Statement
+Board of Directors & Officers
+PSF Staff
+Annual Impact Report
+Fiscal Sponsorees
+Public Records
+Legal & Policies
+PSF FAQ
+Developers in Residence
+Sponsorship
+PSF Sponsors
+Apply to Sponsor
+Membership
+Sign up as a Member of the PSF!
+Membership FAQ
+PSF Elections
+Nominate a Fellow & Fellows Roster
+Donate
+End of year fundraiser: Power Python in 2024
+Donate to the PSF
+Become a Supporting Member of the PSF
+PSF Matching Donations
+Volunteer
+Volunteer for the PSF
+PSF Work Groups
+Volunteer for PyCon US
+Grants
+Grants program
+Grants Program FAQ
+PyCon US
+News & Community
+Subscribe to the Newsletter
+PSF Blog
+Python Community Code of Conduct
+Community Awards
+Discourse
+PSF
+>>>
+Logo
+The Python Logo
+The Python Logo
+Projects and companies that use Python are encouraged to incorporate the Python
+logo on their websites, brochures, packaging, and elsewhere to indicate suitability
+for use with Python or implementation in Python.  Use of the "two snakes" logo element alone (the logo device), without the accompanying wordmark is permitted on the same terms as the combined logo.
+Combined logo:
+Logo device only:
+Currently, the following larger sized and vector variants of the logo are available:
+PNG format
+-- the original master which
+should open as a vector image in Adobe Fireworks
+PNG format (flattened)
+Photoshop format
+SVG format (generic SVG export from Inkscape)
+SVG format (Inkscape-specific SVG)
+SVG format of only "two snakes"
+PNG format (269 Ã 326) of only "two snakes"
+The font used in the logo is called "Flux Regular".  The PSF owns a copy
+but we cannot distribute it, except for work on the PSF's behalf.
+The Python Powered Logo
+The official Python Powered logo is available in two forms, wide and tall:
+This logo available in sizes
+200x80
+,
+140x56
+,
+100x40
+,
+and
+70x28
+.   Also as
+SVG format
+source file.
+This logo available in sizes
+140x182
+,
+100x130
+,
+70x91
+,
+and
+50x65
+.   Also as
+SVG format
+source file.
+Guidelines for Use
+The Python logo is a trademark of the Python Software Foundation, which is
+responsible for defending against any damaging or confusing uses of the
+trademark.
+See the
+PSF Trademark Usage Policy
+.
+In general, we want the logo to be used as widely as possible to indicate
+use of Python or suitability for Python.  However, please
+ask first
+when using a derived version of the
+logo or when in doubt.
+T-shirts and other Merchandise
+Making your own shirts and other items featuring the Python logo is OK, but please seek permission from the PSF if you are planning to sell merchandise that shows the Python logo.
+The PSF
+The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

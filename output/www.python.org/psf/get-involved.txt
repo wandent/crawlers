@@ -1,0 +1,219 @@
+ð Hey Community Members! | Python Software Foundation
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Mission Statement
+Board of Directors & Officers
+PSF Staff
+Annual Impact Report
+Fiscal Sponsorees
+Public Records
+Legal & Policies
+PSF FAQ
+Developers in Residence
+Sponsorship
+PSF Sponsors
+Apply to Sponsor
+Membership
+Sign up as a Member of the PSF!
+Membership FAQ
+PSF Elections
+Nominate a Fellow & Fellows Roster
+Donate
+End of year fundraiser: Power Python in 2024
+Donate to the PSF
+Become a Supporting Member of the PSF
+PSF Matching Donations
+Volunteer
+Volunteer for the PSF
+PSF Work Groups
+Volunteer for PyCon US
+Grants
+Grants program
+Grants Program FAQ
+PyCon US
+News & Community
+Subscribe to the Newsletter
+PSF Blog
+Python Community Code of Conduct
+Community Awards
+Discourse
+Python
+>>>
+Get Involved
+ð Hey Community Members!
+More than 20 ways to get involved & stay informed!
+Watch any of
+these talks
+given about the PSF (most recent one is about PyPI presented by Ee, our Director of Infrastructure!)
+Want to financially support the PSF?
+Donate!
+Read
+our blog
+Sign up
+to receive our quarterly newsletter
+Follow us on
+Twitter
+or
+Mastodon
+Become a
+Basic member
+If you are already a Basic member, consider becoming a
+Contributing
+,
+Managing
+, and/or
+Supporting
+member.
+If you want to be a PSF Board Member, add your nomination to
+this page
+next time we have an election (May/June 2022)
+Join the
+psf-community@
+mailing list (basic members or above)
+Join the
+psf-vote@
+mailing list and be an active voter (must be a Contributing, Managing, Supporting, and/or Fellow member)
+Nominate someone
+to be a Fellow member
+If you are a Fellow member already,
+join the Fellow Work Group
+to help vote in new Fellow members
+Nominate someone
+to receive a Community Service Award
+Interested in packaging?
+Check out the discussion on Discourse
+Help PyPI
+test out new beta features
+Follow
+PyCon
+on Twitter!
+Interested in Python in Education? Join the
+Education Sig mailing list
+Interested in jobs.python.org? Help us
+review job postings
+or help us
+improve the functionality
+Know of a Python community workshop or training that could use additional funding?
+Direct them to our grants page
+!
+See someone using the Python or PyCon trademark incorrectly? Notify the
+Trademarks Committee
+Know of a company that should sponsor the PSF?
+Tell us
+or link them to our
+sponsor page
+.
+When the PSF has a donation campaign happening, help us by sharing it with your community and by sharing it on social media (we have one happening right now:
+https://www.python.org/psf/donations/2021-q4-drive/
+)
+Participate in the 2021 Python Developers Survey:
+https://surveys.jetbrains.com/s3/python-developers-survey-2021
+The PSF
+The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

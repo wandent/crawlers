@@ -1,0 +1,277 @@
+Help | Python.org
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Python
+>>>
+About
+>>>
+Help
+Help
+New to programming and to Python?
+Check out the
+Beginner's Guide
+.
+New to Python?
+Read the standard
+tutorial
+.
+Look for a suitable book from
+a growing list of titles
+.
+Looking for code?
+See the
+download page
+for links to the Python interpreter.
+Explore the
+development repository
+.
+Got a Python problem or question?
+First check the
+Python FAQs
+, with answers to many common,
+general Python questions.
+The
+Python Help category of the discuss.python.org website
+hosts usage questions and answers from the Python community.
+The
+tutor list
+offers interactive help.
+If the tutor list isn't your cup of tea, there are many
+other mailing lists and newsgroups
+.
+Stack Overflow
+has many
+Python questions and answers
+.
+You can post questions and ask for general advice about your code at the
+r/LearnPython
+subreddit.
+If you suspect a bug in the Python core, search the
+Python Bug Tracker
+.
+If you think you've found a security vulnerability in Python, please read
+the instructions for reporting security issues
+.
+If you've found a problem with this web site, check the
+pythondotorg issue tracker
+.
+Looking for a particular Python module or application?
+Try the
+Python Package Index
+to browse and search an
+extensive list of registered packages.
+Want to contribute?
+To report a bug in the Python core, use the
+Python Bug Tracker
+.
+To report a problem with this web site, use the
+pythondotorg issue tracker
+.
+To contribute a bug fix or other patch to the Python
+core, see the
+Python Developer's Guide
+.
+To contribute to the official
+Python documentation
+, use the
+Issue Tracker
+to contribute a documentation patch.  See
+also the guide to
+Helping with Documentation
+.
+To contribute to the official Python website, see the
+About the Python Web Site
+page or read the
+developer guide on Read the Docs
+.
+To announce your module or application to the Python community,
+use
+comp.lang.python.announce
+(or via
+email,
+python-announce@python.org
+,
+if you lack news access).  More info:
+the announcements newsgroup
+description
+Need to contact the Python Software Foundation?
+Contact
+psf@python.org
+and let us
+know how we can help!
+Problems with this website?
+If you're having issues with python.org itself, contact
+webmaster@python.org
+and let us
+know how we can help!
+Other Issues?
+If you have a question not answered here, please
+reach out on discuss.python.org
+.
+The PSF
+The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

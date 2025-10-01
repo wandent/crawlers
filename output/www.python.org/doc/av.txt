@@ -1,0 +1,256 @@
+Audio/Video Instructional Materials for Python | Python.org
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Audio/Video Instructional Materials for Python
+There is a growing body of podcasts, screencasts and video presentations for
+the Python community.  This page collects some of the best.
+Podcast Repositories
+core.py
+Pablo Galindo and Åukasz Langa talk about Python internals, because they work on Python internals.
+PyPodcats
+Hidden Figures of Python podcast series. Our goal is to highlight the contributions and accomplishments of the underrepresented group members in the Python community.
+Talk Python To Me
+A podcast on Python and related technologies.
+The Real Python Podcast
+Hear whatâs new in the world of Python programming and become a more effective Pythonista.
+Python Bytes
+Python headlines delivered directly to your earbuds.
+Python Test
+Practical automated testing for software engineers using Python.
+Python People
+A podcast about getting to know the people who help make the Python community great.
+Django Chat
+A podcast on the Django Web Framework by Will Vincent and Carlton Gibson.
+Pybites Podcast
+A podcast about Python development, career and mindset skills.
+Sad Python Girls Club
+Refreshing insights of the VS Code Python team, with authentic perspectives on the Python ecosystem and how VS Code fits in it.
+Inactive Podcast Repositories
+Python Community News
+A look at the news around and impacting the Python Community.
+Podcast.__init__
+A podcast about Python and the people who make it great.
+Radio Free Python
+A podcast of Python news and interviews by Larry Hastings.
+From Python import podcast
+From Python Import Podcast is a bimonthly podcast dedicated to sharing thoughts, opinions, rants,
+and intelligent discussion about all things Python.
+A Little Bit of Python
+An occasional podcast on Python by
+Michael Foord
+,
+Steve Holden
+,
+Andrew Kuchling
+,
+Dr. Brett Cannon
+and
+Jesse Noller
+.
+Python411
+Python411 is a series of podcasts about Python presented by Ron Stephens,
+aimed at hobbyists and others who are learning Python.  Each episode
+focuses on one aspect of learning Python, or one kind of Python
+programming, and points to online tools and tutorials.  Python related news
+and events will also be reported upon as well as interviews with key
+Python contributors.
+Ron has built up quite a collection of podcasts since he started in May
+2005 - over fifty as of April 2007.  They are great for listening to on
+the train or in traffic.
+The site provides
+an XML/RSS feed
+to which you can subscribe with your
+favorite reader or
+make a live bookmark of dropdown podcast titles
+using Mozilla Firefox.
+Djangodose
+A podcast about all things Django, discussing new features
+in the development tree, how-tos, and listener questions.
+Jython Monthly
+Interviews and coverage of specific Jython-related events in a pseudo-live podcast fashion.
+PyCon Podcast
+The PyCon podcast carries recordings of talks from
+the PyCon conference
+.
+Hear the talks you missed!
+Conference Talk and Video Lecture Repositories
+pyvideo.org
+An index to many talk and session videos made available by Python
+conferences and user groups around the world. The site makes it
+very easy to find interesting Python talk videos and displays
+them in a clean and uncluttered way.
+PyCon US on YouTube
+Keynotes, talks and tutorials from PyCon US 2020 onwards.
+EuroPython on YouTube
+Keynotes, talks and tutorials from EuroPython 2011 onwards.
+PyCon US 08 on YouTube
+Raw video of talks from the 2008 conference are available on YouTube.
+Because they're the raw video, presentation slides have not been
+edited into the recording and no cleanup of the audio has been done.
+The PSF
+The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

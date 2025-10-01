@@ -1,0 +1,264 @@
+Python Documentation Index | Python.org
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Python
+>>>
+Documentation
+>>>
+Python Essays
+Python Documentation Index
+Python Essays
+In this directory I place short essays (anything from 500 to 5000
+words) on various Python subjects.  See also a collection of
+presentations
+I have given.  See also my
+blog
+at blogspot.com and my
+previous blog
+at
+artima.com.
+--
+Guido van Rossum
+Table of contents (in mostly chronological order)
+Unifying types and classes in Python 2.2
+(See below)
+Foreword for "Programming Python" (1st ed.)
+Written in 1996, this gives an overview of the early history and
+background of Python and some of my philosophy about software design
+and project management.  See also my
+foreword to the 2nd edition
+.
+Implementing Graphs
+An elegant and perhaps not obvious way to represent graphs using
+Python's most fundamental and versatile data types, lists and
+dictionaries.
+An Optimization Anecdote
+Required reading if you find that your Python code runs too slow.
+Metaclass Programming in Python 1.5
+Warning: reading this document may cause your brain to explode.
+Built-in Package Support in Python 1.5
+The most official documentation for the new package features in
+Python 1.5.
+Standard Exception Classes in Python 1.5
+The most official documentation for the new exception features in
+Python 1.5.  (Updated for Python 1.5.2 by Barry Warsaw.)
+Glue It All Together With Python
+A position paper I wrote for and presented at the
+OMG-DARPA-MCC workshop on compositional software architectures
+in Monterey,
+California, January 6-8, 1998.
+What Is Python? Executive Summary
+A short (two paragraphs) high-level presentation of Python's virtues.
+Comparing Python to Other Languages
+Activist ammo or flame fodder?  (Note: I received lots of feedback
+when I posted this to comp.lang.python.  Unfortunately the feedback
+was diverted to a separate mailbox that I didn't know I had -- when I
+finally found it, I was a bit overwhelmed and so far have not yet
+found the time to update the article.)
+Proposed Improvements to Module Cleanup
+A revised version of the proposal I posted to comp.lang.python on
+Feb 6, 1998.  This has been adopted in Python 1.5.1.
+Open Source Summit Trip Report
+My trip report of O'Reilly's Open Source Summit, essentially as
+posted on c.l.p.  This version published in the Linux Gazette (it's an
+external link), in their May 1998 issue.
+Debugging Reference Count Problems
+An edited version of a posting to c.l.p on this subject, on May 27, 1998.
+Computer Programming for Everybody (old)
+A funding proposal that was accepted by DARPA in March 1999.
+Computer Programming for Everybody
+Revised, extended version of the previous proposal.
+Interview in Linux Journal
+Not quite an essay, but a stream of consciousness penned down by a
+journalist...  More thoughts about CP4E.
+Interview in by Frank Willison for "Frankly Speaking" column
+Another stream of consciousness transcribed by a friendly
+listener...  Not just on CP4E.
+Foreword for "Programming Python" (2nd ed.)
+The story continues...
+Unifying types and classes in Python 2.2
+An introduction to the type/class unification effort in Python
+2.2.  Note that the unification work is officially labeled
+experimental
+and is subject to change in future releases of
+Python.
+Parade of the PEPs
+To start off Developer's Day at the
+Python10 conference
+I gave a
+keynote ending in what I dubbed "the parade of the PEPs". It was a
+brief overview of
+all open PEPs
+, where I gave my highly personal and subjective opinion
+for each PEP.  Later, I realized that this might have been of interest
+to other developers.  I didn't take notes at the conference, so below
+is a different set of comments that I created from scratch during a
+single two-hour sitting on March 7, 2002.  I intend to occasionally
+update this with new comments and new PEPs.
+The PSF
+The Python Software Foundation is the organization behind Python. Become a member of the PSF and help advance the software and our mission.
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice

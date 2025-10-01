@@ -1,0 +1,222 @@
+Our Community | Python.org
+Notice:
+While JavaScript is not essential for this website, your interaction with the content will be limited. Please turn JavaScript on for the full experience.
+Skip to content
+▼
+Close
+Python
+PSF
+Docs
+PyPI
+Jobs
+Community
+▲
+The Python Network
+Donate
+≡
+Menu
+Search This Site
+GO
+A
+A
+Smaller
+Larger
+Reset
+Socialize
+LinkedIn
+Mastodon
+Chat on IRC
+Twitter
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Python’s community is vast
+;
+diverse & aims to grow
+;
+Python is Open
+.
+Great software is supported by great people, and Python is no exception. Our user base is enthusiastic and dedicated to spreading use of the language far and wide. Our community can help support the beginner, the expert, and adds to the ever-increasing open-source knowledgebase.
+Getting Started
+New to the community? Here are some great places to get started:
+Python FAQs
+Attend a Conference
+Diversity Statement
+Community Survey
+We want to be open about how we can improve transparency, provide the community with opportunities to interact with us, and be responsive to raised suggestions.
+Contribute by filling out the Python Software Foundation Community Survey
+here
+.
+Success Stories
+My experience with the Python community has been awesome. I have met some fantastic people through local meetups and gotten great support.
+Alex Gaynor
+Python Weekly
+Python Weekly is a free weekly email newsletter featuring curated news, articles, new releases, jobs, and more. Curated by
+Rahul Chaudhary
+every Thursday.
+Go to
+pythonweekly.com
+to sign up.
+PySlackers
+PySlackers is a community of Python enthusiasts centered around an open Slack team.
+Go to
+pyslackers.com
+for more information and to join.
+Python Discord
+Python Discord is a large community focused around the Python programming language.
+Go to
+pythondiscord.com
+for more information and to join.
+Python Developers Community – LinkedIn
+This is the place where Python Engineers level up their knowledge, skills and network. Exchange technical publications, coding tutorials and other learning resources.
+Go to the
+Python Developers Community on LinkedIn
+.
+Internet Relay Chat
+Libera.Chat
+hosts several channels.
+Select an IRC client
+,
+register your nickname with Libera.Chat
+, and you can be off and running!
+Libera.Chat IRC General Channels
+#python
+for general questions
+#python-dev
+for CPython developers
+▲
+Back to Top
+About
+Applications
+Quotes
+Getting Started
+Help
+Python Brochure
+Downloads
+All releases
+Source code
+Windows
+macOS
+Android
+Other Platforms
+License
+Alternative Implementations
+Documentation
+Docs
+Audio/Visual Talks
+Beginner's Guide
+Developer's Guide
+FAQ
+Non-English Docs
+PEP Index
+Python Books
+Python Essays
+Community
+Diversity
+Mailing Lists
+IRC
+Forums
+PSF Annual Impact Report
+Python Conferences
+Special Interest Groups
+Python Logo
+Python Wiki
+Code of Conduct
+Community Awards
+Get Involved
+Shared Stories
+Success Stories
+Arts
+Business
+Education
+Engineering
+Government
+Scientific
+Software Development
+News
+Python News
+PSF Newsletter
+PSF News
+PyCon US News
+News from the Community
+Events
+Python Events
+User Group Events
+Python Events Archive
+User Group Events Archive
+Submit an Event
+Contributing
+Developer's Guide
+Issue Tracker
+python-dev list
+Core Mentorship
+Report a Security Issue
+▲
+Back to Top
+Help &
+General
+Contact
+Diversity
+Initiatives
+Submit Website Bug
+Status
+Copyright ©2001-2025.
+Python Software Foundation
+Legal Statements
+Privacy Notice
