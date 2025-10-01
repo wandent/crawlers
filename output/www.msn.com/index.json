@@ -1,0 +1,556 @@
+{
+  "summary": {
+    "root_url": "https://www.msn.com/pt-br/shopping",
+    "pages_saved": 108,
+    "output_dir": "output\\www.msn.com",
+    "elapsed_sec": 118.41,
+    "max_pages": 150,
+    "respect_robots": true,
+    "robots_allow": 0,
+    "robots_disallow": 13,
+    "effective_delay": 0.1,
+    "content_format": "text/plain"
+  },
+  "pages": [
+    {
+      "url": "https://www.msn.com/pt-br/shopping",
+      "file": "pt-br\\shopping.txt",
+      "sha256": "c6dd349a82dd3f5386b1e5fed471c7db8224a97295b8ee615c586d6073f750ef"
+    },
+    {
+      "url": "https://www.msn.com/?FORM=Z9FD1",
+      "file": "index.txt",
+      "sha256": "9871605be8d4b2a982914bf5c9348e7b84a18494ecb9d8525be69f42eebd7566"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=357108782C1868FF2AEC1E002D3369B7",
+      "file": "shop.txt",
+      "sha256": "581c1bc4b4fe1303bac8277e4287bfd2ff37c83f3bbae50fc9739ef0de4b6c94"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB",
+      "file": "shop.txt",
+      "sha256": "e300d0afbe6691ba1a77bd022f559d941ae819a8f0bcbaa5eef4239dc824fee2"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=1E501215AB576F5324D0046DAA7C6E9D",
+      "file": "shop.txt",
+      "sha256": "1b1924bb9e18ea9041740fff47049e5e643833f25d7dce79b3bfc22101dec0d5"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=28D0474DA1C86A211A245135A0B06B8F",
+      "file": "shop.txt",
+      "sha256": "ced672ff8bf2c2aff2751de4a292e6a22eca812dfb4d6bf41299467121113eeb"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=13B23E35C48666A30C28284DC5AD675C",
+      "file": "shop.txt",
+      "sha256": "da2b49aef443a025479761852337f33cda954e5b0c2a36af4c745f518d62b5a2"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=345E7C7CFED96504388E6A04FFFD645E",
+      "file": "shop.txt",
+      "sha256": "b2cdd51c69264b0c9b645e9a18e35a4c56b5adb41ed454b7137bf2ab53bdb5a0"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=13CCDC1457EB66D300D3CA6C56516715",
+      "file": "shop.txt",
+      "sha256": "6f3b25cc3f2b876b77a6c31d38631c134a66aa097f30ad88b6ef94326f1358b3"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=15EF081D0F5E68451DC71E650ED769C9",
+      "file": "shop.txt",
+      "sha256": "49be5bf6fcaee1db75b38850d95022ba9599df14269f2e01dd4518aab5ffafb4"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=1409F9FFD84B64462051EF87D98C6583",
+      "file": "shop.txt",
+      "sha256": "24fbb2a05df1e6024c2de0ae0c57ad1230216dcc4268bb9f9d09e9a2177f023b"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=0C9DFC28350362240AC1EA5034906334",
+      "file": "shop.txt",
+      "sha256": "97e9ff987b667efa3d10391a879abb951e1e4f6ceaec08774ab2ff28ea336c03"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=294D1B1104E861A505D10D69054A602B",
+      "file": "shop.txt",
+      "sha256": "b1698c4d52f77de852e1792d95ef4232cc5c69c054706b99bbb4b59993001cf8"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=13EA43A982F16725339555D183EA6617",
+      "file": "shop.txt",
+      "sha256": "77a6a9efa819e210a8c331850261c8d5f13c784c6b8ca2470cb18a6086c2fe67"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=3CA60AC18513661817331CB984956781",
+      "file": "shop.txt",
+      "sha256": "9802164fb42f4e354009eb59fc1551126e1b5cde98303f1e300516a02cfd6605"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=154DE585262964103824F3FD27DE65BC",
+      "file": "shop.txt",
+      "sha256": "bf1a20b106a40fefcbf4501752e815db1704f2111112582d23badedd8b14e339"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=0D791624B9E66DAE225F005CB8716C58",
+      "file": "shop.txt",
+      "sha256": "caf7fa9d34cf10a0317f8e396b0112876ae82754517050d4a3cc11869d28bfda"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=25A9B8F27E78633E26B3AE8A7FEF626D",
+      "file": "shop.txt",
+      "sha256": "8cc40bf41f9b6874eb7ec4c77851580eaff427bcbbe7dd344eb84e3cd86a86a3"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=01F7703429D66BF12C93664C285F6A50",
+      "file": "shop.txt",
+      "sha256": "bfdffab746d3432d9f0f3e9b84ba4f1f2e33e8ee98dc0c94fc707623473e21b9"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=3BEB27BBCDE2663F32AB31C3CC646784",
+      "file": "shop.txt",
+      "sha256": "36cda711871b25f0c6dcc68c6b61cf429d7c5bca960b28429b40c5a93c9fb724"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=1227B32EF07E6D3210A6A556F16A6C7C",
+      "file": "shop.txt",
+      "sha256": "12642fb2c52db2f98f45f924d15c4f2da05b160c37a3c810a1b48e3cffcd61b5"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=27F9C381E8F7636E2CBAD5F9E97E6215",
+      "file": "shop.txt",
+      "sha256": "c0fc420767da5f6b686ebd2d984c6b7e737311d35484703941fa5f2df8846fdc"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=326113D1104E6A8A30A805A911C76B27",
+      "file": "shop.txt",
+      "sha256": "7103d2b37451b67baa27c0e46703029dc0d2b51c4082a6b78572316eb76f2626"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=0886A4812C40683E0CA6B2F92D4A69BD",
+      "file": "shop.txt",
+      "sha256": "63eada41617e6d50144aee9cc534dfc635044ad14d0bedf6bc74719a5d2439bb"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=2EAE2911677362E7165D3F69668E6316",
+      "file": "shop.txt",
+      "sha256": "4ebe772cebf09f673b30d0a9566bd18051e782b4e712360a9db10028fe799790"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=0616936A280C641A3DFA851229DB6543",
+      "file": "shop.txt",
+      "sha256": "419ecaf6213c873e2cc9fd4f41276e80e93d9948e7b2d825af325d86081d5b94"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=36D00B2089E266B43FEC1D5888F96712",
+      "file": "shop.txt",
+      "sha256": "576bb35562c14f5ff67b25e805ed355955c5750e28d42113dcc272b3064b2bff"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=130297DB04C96320355E81A305E26234",
+      "file": "shop.txt",
+      "sha256": "8e917588f526421ae3ddd7cd886a8257871f64184fe462b456e3604d7a3b9f63"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=3634E359AB26641F0AFAF521AACE6563",
+      "file": "shop.txt",
+      "sha256": "32e62c0f788a976a9c10de086cc07835ca2e01e3bc22cc3a6b5cff32191bd9ae"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=302575691A4F6F531F6A63111B646EC4",
+      "file": "shop.txt",
+      "sha256": "53db8347882f62b10e3fc39bb116ee83a4aacabd5e8fffb879f62d4da7c181b3"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=1BCF63EE3E4569E901C575963FF16891",
+      "file": "shop.txt",
+      "sha256": "a62f30b7f54aca0bf20bfcc1a0f8f6d1f58113aa574cd0e11c0603619b3894bb"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=1176EF3283B16BFE37ECF94A824E6A6A",
+      "file": "shop.txt",
+      "sha256": "0222c36732558bcd2e278402d5212019576c04c85b2e2cfbb5e6f6042527efd3"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=33E0D37683B969BD2B8AC50E82D36887",
+      "file": "shop.txt",
+      "sha256": "ddb3aa5f59c435e60bb02cc5d497d5f1541b66677104b9a00baf2bf79b296402"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=07BC33D42A6168C8240225AC2BD56962",
+      "file": "shop.txt",
+      "sha256": "f74683cea052c95b71c8a9cf32caa4f0e54f705c0e1996b2fb63028123d56d87"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=281E5CA3EAD86C2E2C164ADBEB396D30",
+      "file": "shop.txt",
+      "sha256": "11bd464350547fe422c5bddc03aafe129956872114532b415e7c98b5c1b761f7"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=28C8ABD229696C9335A5BDAA28FE6D3C",
+      "file": "shop.txt",
+      "sha256": "3ea708074bd625fd09b693a0f0bcbcc9377a9b2882fac0cb1a6b52563d0ba67b"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=0A7FBA91331D6B5E191FACE932366A45",
+      "file": "shop.txt",
+      "sha256": "7cc2baa0aef557f93461ac7eb2aae4b3c3444b1ae3907ea865999c6ffae69e51"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=1547AA1215B063F92451BC6A149B62C2",
+      "file": "shop.txt",
+      "sha256": "dbff17f7faeceea4de86ca5997fb778acc18f943b2145e57ac323c393bb564a0"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=183163054C8163CE1A75757D4D1062D8",
+      "file": "shop.txt",
+      "sha256": "57a7d90a37f69c44852b59a2fd0f8529bda3840367b58c2c8dbf787b05b2e707"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=17264BCFDE696E583B375DB7DF636F63",
+      "file": "shop.txt",
+      "sha256": "b3432ac96c22cd571c17dec7eee2d63a27c867b503f35ea1f039835ef3a460d1"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=26FE32AF69B36C540B7324D768BD6D6D",
+      "file": "shop.txt",
+      "sha256": "0bd82e106d50279820ebbf9ea758f347ceebb2914051eb80d68a795e810e6744"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=1E09D3DAA748636A1FB4C5A2A6636263",
+      "file": "shop.txt",
+      "sha256": "034420c2dffdabee5dee8e088942c1ee18517ca8e98460ac3f8f79ea6510e6c6"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=3BD83A8131B76A6932552CF930956BB8",
+      "file": "shop.txt",
+      "sha256": "f8c0d3ea3448aac143e3518b066653d7837095e2b4a6283eb487095313181dad"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=1691E6FBF0F46A0F17E0F083F1726B62",
+      "file": "shop.txt",
+      "sha256": "87b5511f71e8891a6e0e0ef01046284c586289ffff1823ded85439c3a0178b0c"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=33A2E7EAD806628E0B80F192D92D6307",
+      "file": "shop.txt",
+      "sha256": "329f07bb08c36f0a538bf61aeb92a0828edc025e9c6f3b45611a9967c8305fe6"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=164EEC6D96766D8B0AAAFA1597FE6C52",
+      "file": "shop.txt",
+      "sha256": "1914d3a747bcd78bb81c2078c4d0be651ce12fb8407858756e8a489f13abe677"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=119E561B1E81674A1AE640631FAA66E4",
+      "file": "shop.txt",
+      "sha256": "fd91168d3b1f3cb7e15396215682f59f6e1845f9cb4bd5fa18f975d7c291ef54"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=12297477F0FC6CAE1380620FF12B6D93",
+      "file": "shop.txt",
+      "sha256": "37f2db476aca4006c61035edbf052d423ed1033989011e3f0e2eed00be795d3f"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=04360C09B67D66893BF01A71B7686792",
+      "file": "shop.txt",
+      "sha256": "ce3bfe8ecb2e964021c5ed6ae8e0bdf41cf4f52735d65b11e00f24a6f7346109"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=048E15650D4765152327031D0C906404",
+      "file": "shop.txt",
+      "sha256": "910655dbf51749ab12a7c6ca9a53aab5e73b80495e36e01878515068d09e8c4c"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=2F33DFAAF5416EF905A1C9D2F4C46FA0",
+      "file": "shop.txt",
+      "sha256": "66ad54788f34e75df1f3d13708e10484539340f5f6dd73347f705c995b55fd77"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=03B47687965A6E2D1BFE60FF97CA6FEC",
+      "file": "shop.txt",
+      "sha256": "f77a4f738dc8a220f7c1336a5091e53cf83d4074de177b7ba80228a4736929bd"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=08D47062CB5D6F4D2ACA661ACA016EF3",
+      "file": "shop.txt",
+      "sha256": "ad38bdc82caa535cbce47b8550731bade31aeed1376aa5fbd98bf0c0761fd4d4"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=31BD2689372669BF1DFC30F1364668C0",
+      "file": "shop.txt",
+      "sha256": "428bdcb475ca883196cc4a9edf5ed8876fd7932e7ad46dd24ea03496d0b6183e"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=3E7F97329EE16699005F814A9F366750",
+      "file": "shop.txt",
+      "sha256": "65749e52b1418e3a2814a7d16597f93a0759b840e7fc8ae49922c20d447d900d"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=1499F54EF81266C12DC6E336F9B86732",
+      "file": "shop.txt",
+      "sha256": "c383b47076eac22e380466432d36ccb0f19ab87a99c2fbc4398cddf4eda3164b"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=242520FFC1E9626129DA3687C0BC63A7",
+      "file": "shop.txt",
+      "sha256": "307a515ca38c8a41e37e435b72f3c0735bdb416eb8b758ea5e091fdf2dc53298"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=0C1F6DDADF376B9C2EC27BA2DE096AC0",
+      "file": "shop.txt",
+      "sha256": "82c21f25cb7f0da02e9234ab3f4b66d21c884d1be43ee3957261738136050139"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=3D873F85F830628E146A29FDF9B56345",
+      "file": "shop.txt",
+      "sha256": "ae21f61bfbd33954727ad97ae82e8048fdbf6aca2880005d40e12fd53dd50df7"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=24821B620B9A69D325E70D1A0A78680F",
+      "file": "shop.txt",
+      "sha256": "0d82cb963f4a4c5fa43674b0c27f5a043b1cc1a16196b2df081c339770f906eb"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=323C1B51E2E46DF11E440D29E3336CF8",
+      "file": "shop.txt",
+      "sha256": "6e9bc4b756121f319b26ef4b30163703a668458e111eb23a4cf6ad57dbaf2cee"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=21686909AAE0637335D87F71ABF762B5",
+      "file": "shop.txt",
+      "sha256": "bddb58228ac48d852edaca07e0067be9c1675f8d704e16d7a32ec931a411fb76"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=228628113D9265E61E043E693C4564C6",
+      "file": "shop.txt",
+      "sha256": "cb4df4c2a4579dd311008dcd84ef76bd3b05eb2c4c0a700c074d988cf8b22759"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=2614340D2653603711E4227527606142",
+      "file": "shop.txt",
+      "sha256": "8bcf493660a63572f060a2f8afa79c44fcd0836e5ff2422cb608c977b9058352"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=21CD3E15E41D695C33C9286DE5CA68D8",
+      "file": "shop.txt",
+      "sha256": "c45cd93870ed9dd756b2d7cb5537c50f621fa206645d5b4205ed3218beb214ff"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=20EA58ABF36761AB2C8D4ED3F2F460A2",
+      "file": "shop.txt",
+      "sha256": "c03c0db33a48c962071d7d7da3a83d39c76edf179e70ca05d4b88fe99f2bfe91"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=1405C2E9C0B467E700A7D491C12766B8",
+      "file": "shop.txt",
+      "sha256": "9356cd4db8d9a61c508a146fecf034b1dac155c5b7f1ead3fcb8972687a6c1be"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=2658D48578E46CA40B1CC2FD79146D90",
+      "file": "shop.txt",
+      "sha256": "90f02da1f9ed4a110f38acdf95885813b2c81a48d555d2ff2145099071892517"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=37422F4A228667420AA53932236E669D",
+      "file": "shop.txt",
+      "sha256": "e9e6baa770b6a11e8ad7b6cd6249f996350a967c5d9d30782ae06859f610c6f4"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=217732EBDE8B6D6D00492493DFA36C62",
+      "file": "shop.txt",
+      "sha256": "86cf767e8a9391711ba84ce25bd6c3b98094c7f3d62be0ddf598d442767b71f8"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=14BEB624805C66931D1BA05C81AB6725",
+      "file": "shop.txt",
+      "sha256": "ddcf67d2ef3344b89ad38494f783abf2901d3f4227cb694e447da2b43c0df0fb"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=390DF836017B6C7006A3EE4E00166DC6",
+      "file": "shop.txt",
+      "sha256": "44436ad79532bfe0327930492654ef81872b3d44be5ab79e478051dbb0d46fc4"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=0EFBB310EB476EFE23A9A568EA906FAE",
+      "file": "shop.txt",
+      "sha256": "5a9671ff5316030fe8efe7ae09c12656c976d2ebe0a53573b128236e0274e189"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=2E7F0D7834E26C26384B1B0035C26DF2",
+      "file": "shop.txt",
+      "sha256": "3a51b74ceb10f014f320b14674e9f1ead850b7de10ef39568b519a170ffcee99"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=3D87557511CC63AD140F430D10A7628A",
+      "file": "shop.txt",
+      "sha256": "d8bbb7b7818bde8bdc4d927220663a38c3c0f10c572083788ec2e253d16150ce"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=204C19CA40B66E8908800FB241C16FBE",
+      "file": "shop.txt",
+      "sha256": "eb421b5efe374dc0712e524f06d093c6a06d972beea6433b1fdaf29ab7db1892"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=15DAA353A99662FF3A81B52BA85F6397",
+      "file": "shop.txt",
+      "sha256": "6ef5ba1d20bce1a3fe8b57e2bc9ed55f7c4ec42059a24b17f90f993b7700a787"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=0326E17EDCDB63220CEFF706DD26620B",
+      "file": "shop.txt",
+      "sha256": "466e7cb64b8b5082f09931bdb0ea5d6daa6ee8a9fde9c99594163f38561ce764"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=2A242DA514F567C2354F3BDD1566663D",
+      "file": "shop.txt",
+      "sha256": "5f7932b886bd9c346d93d334374347b1d7b929d5745832486e352f2ad7da080c"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=2EA4CB69974C67511EB6DD11969B661B",
+      "file": "shop.txt",
+      "sha256": "8978dcb7427104c9234323dcd66310eff1bc2c9fcd7511156c908738239eeb60"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=347A97CBFE3C694D1B6381B3FFEB68E2",
+      "file": "shop.txt",
+      "sha256": "f8c11e733cd7cd3ba8bd499dedc82bf7cccb5dd54c34f7d76b1a0e8476f35dd0"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=1FD8AB34C64B6AD30052BD4CC74A6B8D",
+      "file": "shop.txt",
+      "sha256": "5da0fce81d815f1657f7c033c1a3ebbcf6eb49a925445314e6efa7586c273995"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=0F5482E6F06E6F2519D7949EF1C36EB6",
+      "file": "shop.txt",
+      "sha256": "355c8ce605c1e4cd9d0078f9576781e1e14ae43ccdcdbf9f3d5ec91c9177c439"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=25FDA5A1EF436A842F9AB3D9EE166B5A",
+      "file": "shop.txt",
+      "sha256": "fb16a557e7857fee82fb95bf2e6a7a51c926dba1ac62fc80a869cc30e06b2961"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=2C6C4B4FCCD9696815825D37CD066856",
+      "file": "shop.txt",
+      "sha256": "e025ca29eb1703ac1bea669b88366b42a095bdc8762d1704e834a78fc47af136"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=3C9AB649AAC66DDB0167A031AB646C22",
+      "file": "shop.txt",
+      "sha256": "d1df9091f5ffac4f537d69919a32c0090a8cd199a71febcdff78eb80b1723246"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=2A096EB4AB6566B6340678CCAAB267A3",
+      "file": "shop.txt",
+      "sha256": "5042c6f1646743f5ca1bab1f1053eae7e78bdecf2b238224203a812628117cff"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=162B43888F4F68F0363C55F08E986910",
+      "file": "shop.txt",
+      "sha256": "947e18182ef314c6e2a29caa676144a8323da72aaf62eab07a9171b5cfda8c7a"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=3FCC1230A24C68DA1D650448A3F2694C",
+      "file": "shop.txt",
+      "sha256": "36b6859b47720d9f418e6742c0f66abfc5291ddea362ee4449b7211635ee0555"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=203C88AC1C3D631C16D89ED41DA862BB",
+      "file": "shop.txt",
+      "sha256": "c61f6b47c1ece522c9671598448d5f0807d44930f12f03d2449d6337bfe14635"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=0CE2DBAF4B56665C10F4CDD74ADE6779",
+      "file": "shop.txt",
+      "sha256": "3a17a898f437ecc96a103ec4c1c447fc974b53d7df185ef20e2578714bf46593"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=1A17DD341CAD6E531C4DCB4C1D746FC6",
+      "file": "shop.txt",
+      "sha256": "4d339adfe040ce43b1bbe9565d496955db9fd7626064bd04245653c0dcdc37db"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=1BCF339B649C6FA4091025E3654B6E87",
+      "file": "shop.txt",
+      "sha256": "0b79c325ed956095ab9ba84d3c73c13bdc3ebbeff086c536aa7f5a01020baf87"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=06F4CACE5C1961960CD3DCB65DDB6017",
+      "file": "shop.txt",
+      "sha256": "63bdfefa6d38c7f94c86fa00b56997fe08e89ae7cfa7277ee2fa0161213c5a9d"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=02FE316EFCAB68740CED2716FD5B69B7",
+      "file": "shop.txt",
+      "sha256": "e54bfef146b48fe60ddd7a364ee5d394c580a831ac49e3d459ce602692eb48e8"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=1EDC56F1102E6AFF164E408911296BE6",
+      "file": "shop.txt",
+      "sha256": "da36ad0cdc8881bd1c6f0650955ecb7bf3c9ca5b84956c618038f716383a6435"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=15140BB4823467E63FE51DCC831F6627",
+      "file": "shop.txt",
+      "sha256": "d5e1ed9c26ca40e991dfcfe611e7db9ef2be3d8dcc016116b42dcaf80b4db52b"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=031F8F83D89464FA3A9299FBD91D6527",
+      "file": "shop.txt",
+      "sha256": "371f5594aaa320cf8b674607b0765770a74d594de81d93418986f3bf30bb345e"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=304B46D8DF816DC8272A50A0DEAA6CA9",
+      "file": "shop.txt",
+      "sha256": "6682ed169a94674bcaf71604192c1a335f7e3306dd3550f50b42e0695ea38a88"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=294961D59BEB6FE10B6977AD9ABE6E44",
+      "file": "shop.txt",
+      "sha256": "b7c2fee8bad65c4979e5974d0fe0c1a13354eb18db1b3af007d61514614cb149"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=0C018F8B394C678F199299F3383866C1",
+      "file": "shop.txt",
+      "sha256": "04ef1e16a8bfbfdad2d7086a71e5b42ca0103b55e238d2a6a2ab3a79f8d0a7ee"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=07362ECEE2EF67D9266238B6E3906617",
+      "file": "shop.txt",
+      "sha256": "3148729a18454e3840c84c27a1eaf4298ca06d68b3ab208a566db0fc022ddf17"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=3FC50C58687E602322A41A206901617D",
+      "file": "shop.txt",
+      "sha256": "3ffd5cbe30dde77dd6857f7ba495c0802af3fcbf3506dae7a348b70b21cc7079"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=06128C09CA93652B1E409A71CBEB6427",
+      "file": "shop.txt",
+      "sha256": "4634abca5ba920631c371cf79266a68e899d0098cf3c15dd259da541d6486e17"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=pt-br&sid=11A3122D265666750EE0045527916776",
+      "file": "shop.txt",
+      "sha256": "4b741e1256042319e754ed83db3c4591c3a631b8ccb13961766c7f0e0d1aec7c"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=en&sid=3E4E53D7DAA7678126CB45AFDB0A6678",
+      "file": "shop.txt",
+      "sha256": "1cb186f7e30faa20ad17dd31464e42f30030516447ab0153b9597d3c0866121d"
+    },
+    {
+      "url": "https://www.msn.com/shop?setlang=en&sid=0924BBAEDAA363242459ADD6DB8862DB",
+      "file": "shop.txt",
+      "sha256": "f19228ac4d9e2297e3d1567227337ef438380f9e66310af9d2c95c2dd09afbf0"
+    },
+    {
+      "url": "https://www.msn.com/shop?FORM=SHOPTB&setlang=pt-br&sid=01108A54BC0C663A3A729C2CBD0667B4",
+      "file": "shop.txt",
+      "sha256": "fd1bb04bd13be4bb99fd4d14ff98d6185abb127d966ad77e2deee68930acf78c"
+    }
+  ]
+}

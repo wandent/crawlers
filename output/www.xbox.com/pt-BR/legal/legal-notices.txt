@@ -1,0 +1,477 @@
+Third Party Notices | Xbox
+Pular para o conteúdo principal
+Microsoft
+Xbox
+Xbox Home
+Início
+Game Pass​
+Assine o Game Pass
+Buscar jogos​​
+Ofertas com o Game Pass
+Xbox Cloud Gaming ​
+Jogos
+Página inicial de jogos
+Ver todos os jogos digitais
+Comprar todos os jogos para PC
+Cloud Gaming
+Xbox Play Anywhere
+Jogos gratuitos
+Jogos otimizados
+Jogos compatíveis com versões anteriores
+Vendas e ofertas especiais
+Resgatar código
+Dispositivos
+Explore todos os dispositivos
+Consoles Xbox
+Consoles Xbox
+Conheça o Xbox Series X|S
+Xbox Series X
+Xbox Series S
+Compre todos os consoles
+Compare os consoles
+Onde comprar
+Xbox no PC
+Xbox em dispositivos portáteis
+Xbox em dispositivos móveis
+Xbox nas TVs
+Xbox em headsets de VR
+Acessórios Xbox
+Acessórios Xbox
+Compre todos os acessórios
+Controles
+Fones de ouvido
+Discos rígidos e armazenamento
+Acessório para jogos em dispositivos móveis
+Onde comprar
+Jogar
+Loja
+Comprar jogos
+Comprar o Game Pass
+Comprar consoles
+Compre acessórios
+Comprar ofertas
+Comunidade
+Comunidade
+Comunidade
+FanFest
+Notícias do Xbox
+Para todos
+Para todos
+Nossa filosofia
+Family hub
+Aplicativo Xbox Family Settings
+Jogos acessíveis
+Padrões da comunidade
+Suporte
+Página inicial do suporte
+Status do Xbox
+Tópicos da ajuda
+Tópicos da ajuda
+Conta e perfil
+Assinaturas e cobrança
+Hardware e rede
+Família e segurança online
+Jogos e apps
+Amigos e atividade social
+Jogos acessíveis
+Atualizações do sistema Xbox
+Meu Xbox
+Perfil
+Lista de Desejos
+Desenvolvedores
+Jogos
+Mais
+Toda a Microsoft
+Global
+Microsoft 365
+Teams
+Copilot
+Windows
+Xbox
+Suporte
+Software
+Software
+Aplicações Windows
+IA
+OneDrive
+Outlook
+Como migrar do Skype para o Teams
+OneNote
+Microsoft Teams
+PCs e dispositivos
+PCs e dispositivos
+Compre o Xbox
+Acessórios para PC
+Entretenimento
+Entretenimento
+Xbox Game Pass Ultimate
+Xbox e jogos
+Jogos para PC
+Negócios
+Negócios
+Microsoft Cloud
+Segurança da Microsoft
+Azure
+Dynamics 365
+Microsoft 365 para empresas
+Microsoft Industry
+Microsoft Power Platform
+Windows 365
+Desenvolvedor & it
+Desenvolvedor & it
+Desenvolvedor Microsoft
+Microsoft Learn
+Suporte para aplicativos de marketplace de IA
+Comunidade Microsoft Tech
+Microsoft Marketplace
+Visual Studio
+Outros
+Outros
+Microsoft Rewards
+Segurança e downloads gratuitos
+Educação
+Cartões-presente
+Licenciamento
+Ver mapa do site
+Pesquisar
+Pesquisar em xbox.com
+Nenhum resultado
+Cancelar
+0
+Carrinho
+0 itens no carrinho de compras
+Entrar
+THIRD PARTY NOTICES
+This document provides copyright and credit information for Xbox
+Third Party Notices
+This file is based on or incorporates material from the projects listed below (collectively, “Third Party Code”). Microsoft is not the original author of the Third Party Code. The original copyright notice and license, under which Microsoft received
+        such Third Party Code, are set out below. Such licenses and notices are provided for informational purposes only. Microsoft, not the third party, licenses the Third Party Code to you under the terms set forth in the license terms for the Microsoft
+        product. Microsoft reserves all other rights not expressly granted under this agreement, whether by implication, estoppel or otherwise.
+This product uses cocos2d.
+cocos2d-x
+http://www.cocos2d-x.org
+Copyright (c) 2010-2011 - cocos2d-x community
+Portions Copyright (c) Microsoft Open Technologies, Inc. All Rights Reserved
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language
+        governing permissions and limitations under the License.
+This product uses STL.
+Copyright (c) 1994 Hewlett-Packard Company
+Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission
+        notice appear in supporting documentation. Hewlett-Packard Company makes no representations about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty.
+This product uses Base64.
+Module : Base64.cpp
+Purpose: Implementation for a simple base64 decoding class
+Created: PJN / 22-04-1999
+History: None
+Copyright (c) 1999 - 2004 by PJ Naughter. All rights reserved.
+Copyright / Usage Details:
+You are allowed to include the source code in any product (commercial, shareware, freeware or otherwise) when your product is released in binary form. You are allowed to modify the source code in any way you want except you cannot modify
+        the copyright details at the top of each module. If you want to distribute source code with your application, then you are only allowed to distribute versions released by the author. This is to maintain a single distribution point for the source
+        code.
+This product uses libPNG.
+COPYRIGHT NOTICE, DISCLAIMER, and LICENSE:
+If you modify libpng you may insert additional notices immediately following this sentence.
+This code is released under the libpng license.
+libpng versions 1.2.6, August 15, 2004, through 1.6.12, June 12, 2014, are Copyright (c) 2004, 2006-2014 Glenn Randers-Pehrson, and are distributed according to the same disclaimer and license as libpng-1.2.5 with the following individual added to the
+        list of Contributing Authors
+Cosmin Truta
+libpng versions 1.0.7, July 1, 2000, through 1.2.5 - October 3, 2002, are Copyright (c) 2000-2002 Glenn Randers-Pehrson, and are distributed according to the same disclaimer and license as libpng-1.0.6 with the following individuals added to the list
+        of Contributing Authors
+Simon-Pierre Cadieux
+Eric S. Raymond
+Gilles Vollant
+and with the following additions to the disclaimer:
+There is no warranty against interference with your enjoyment of the library or against infringement. There is no warranty that our efforts or the library will fulfill any of your particular purposes or needs. This library is provided with
+        all faults, and the entire risk of satisfactory quality, performance, accuracy, and effort is with the user.
+libpng versions 0.97, January 1998, through 1.0.6, March 20, 2000, are Copyright (c) 1998, 1999 Glenn Randers-Pehrson, and are distributed according to the same disclaimer and license as libpng-0.96, with the following individuals added to the list of
+        Contributing Authors:
+Tom Lane
+Glenn Randers-Pehrson
+Willem van Schaik
+libpng versions 0.89, June 1996, through 0.96, May 1997, are Copyright (c) 1996, 1997 Andreas Dilger
+Distributed according to the same disclaimer and license as libpng-0.88, with the following individuals added to the list of Contributing Authors:
+John Bowler
+Kevin Bracey
+Sam Bushell
+Magnus Holmgren
+Greg Roelofs
+Tom Tanner
+libpng versions 0.5, May 1995, through 0.88, January 1996, are Copyright (c) 1995, 1996 Guy Eric Schalnat, Group 42, Inc.
+For the purposes of this copyright and license, "Contributing Authors" is defined as the following set of individuals:
+Andreas Dilger
+Dave Martindale
+Guy Eric Schalnat
+Paul Schmidt
+Tim Wegner
+The PNG Reference Library is supplied "AS IS". The Contributing Authors and Group 42, Inc. disclaim all warranties, expressed or implied, including, without limitation, the warranties of merchantability and of fitness for any purpose. The Contributing
+        Authors and Group 42, Inc. assume no liability for direct, indirect, incidental, special, exemplary, or consequential damages, which may result from the use of the PNG Reference Library, even if advised of the possibility of such damage. Permission
+        is hereby granted to use, copy, modify, and distribute this source code, or portions hereof, for any purpose, without fee, subject to the following restrictions:
+1. The origin of this source code must not be misrepresented.
+2. Altered versions must be plainly marked as such and must not be misrepresented as being the original source.
+3. This Copyright notice may not be removed or altered from any source or altered source distribution.
+The Contributing Authors and Group 42, Inc. specifically permit, without fee, and encourage the use of this source code as a component to supporting the PNG file format in commercial products. If you use this source code in a product, acknowledgment is
+        not required but would be appreciated.
+This product uses Huffman.
+Copyright (c) 2007, Douglas Ryan Richardson, Gauss Interprise, Inc
+All rights reserved.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+Neither the name of Gauss Interprise, Inc nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+        IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+        OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+        POSSIBILITY OF SUCH DAMAGE.
+This product uses Saliency.
+Copyright (c) 2011 Qiaosong Wang
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify,
+        merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+        BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+This this software is based in part on the work of the Independent JPEG Group.
+Copyright (C) 1991-2013, Thomas G. Lane, Guido Vollbeding. All Rights Reserved except as specified below.
+Permission is hereby granted to use, copy, modify, and distribute this software (or portions thereof) for any purpose, without fee, subject to these conditions:
+(1) If any part of the source code for this software is distributed, then this README file must be included, with this copyright and no-warranty notice unaltered; and any additions, deletions, or changes to the original files must be clearly indicated in accompanying documentation.
+(2) If only executable code is distributed, then the accompanying documentation must state that "this software is based in part on the work of the Independent JPEG Group".
+(3) Permission for use of this software is granted only if the user accepts full responsibility for any undesirable consequences; the authors accept NO LIABILITY for damages of any kind.
+This product uses util.
+Copyright (c) 1994 Hewlett-Packard Company
+Permission to use, copy, modify, distribute and sell this software
+
+        and its documentation for any purpose is hereby granted without fee,
+        
+        provided that the above copyright notice appear in all copies and
+        
+        that both that copyright notice and this permission notice appear
+        
+        in supporting documentation. Hewlett-Packard Company and Microsoft
+        
+        Corporation make no representations about the suitability of this
+        
+        software for any purpose. It is provided "as is" without express or
+        
+        implied warranty.
+This product uses MD5.
+Copyright (C) 1990, RSA Data Security, Inc. All rights reserved.
+License to copy and use this software is granted provided that 
+        it is identified as the "RSA Data Security, Inc. MD5 Message- 
+        Digest Algorithm" in all material mentioning or referencing this 
+        software or this function.
+License is also granted to make and use derivative works 
+        provided that such works are identified as "derived from the RSA 
+        Data Security, Inc. MD5 Message-Digest Algorithm" in all 
+        material mentioning or referencing the derived work.
+RSA Data Security, Inc. makes no representations concerning 
+        either the merchantability of this software or the suitability 
+        of this software for any particular purpose. It is provided "as 
+        is" without express or implied warranty of any kind.
+These notices must be retained in any copies of any part of this 
+        documentation and/or software.
+This product uses materials from RFC 3492.
+Copyright (C) The Internet Society (2003). All Rights Reserved.
+This document and translations of it may be copied and furnished to
+
+        others, and derivative works that comment on or otherwise explain it
+        
+        or assist in its implementation may be prepared, copied, published
+        
+        and distributed, in whole or in part, without restriction of any
+        
+        kind, provided that the above copyright notice and this paragraph are
+        
+        included on all such copies and derivative works. However, this
+        
+        document itself may not be modified in any way, such as by removing
+        
+        the copyright notice or references to the Internet Society or other
+        
+        Internet organizations, except as needed for the purpose of
+        
+        developing Internet standards in which case the procedures for
+        
+        copyrights defined in the Internet Standards process must be
+        
+        followed, or as required to translate it into languages other than
+        
+        English.
+The limited permissions granted above are perpetual and will not be
+
+        revoked by the Internet Society or its successors or assigns.
+        
+        This document and the information contained herein is provided on an
+        
+        "AS IS" basis and THE INTERNET SOCIETY AND THE INTERNET ENGINEERING
+        
+        TASK FORCE DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING
+        
+        BUT NOT LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION
+        
+        HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF
+        
+        MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+This product uses DotNetZip.
+Microsoft Public License (Ms-PL)
+This license governs use of the accompanying software. If you use the software, you accept this license. If you do not accept the license, do not use the software.
+1. Definitions
+The terms "reproduce," "reproduction," "derivative works," and "distribution" have the same meaning here as under U.S. copyright law.
+A "contribution" is the original software, or any additions or changes to the software.
+A "contributor" is any person that distributes its contribution under this license.
+"Licensed patents" are a contributor's patent claims that read directly on its contribution.
+2. Grant of Rights
+(A) Copyright Grant- Subject to the terms of this license, including the license conditions and limitations in section 3, each contributor grants you a non-exclusive, worldwide, royalty-free copyright license to reproduce its contribution, prepare derivative works of its contribution, and distribute its contribution or any derivative works that you create.
+(B) Patent Grant- Subject to the terms of this license, including the license conditions and limitations in section 3, each contributor grants you a non-exclusive, worldwide, royalty-free license under its licensed patents to make, have made, use, sell, offer for sale, import, and/or otherwise dispose of its contribution in the software or derivative works of the contribution in the software.
+3. Conditions and Limitations
+(A) No Trademark License- This license does not grant you rights to use any contributors' name, logo, or trademarks.
+(B) If you bring a patent claim against any contributor over patents that you claim are infringed by the software, your patent license from such contributor to the software ends automatically.
+(C) If you distribute any portion of the software, you must retain all copyright, patent, trademark, and attribution notices that are present in the software.
+(D) If you distribute any portion of the software in source code form, you may do so only under this license by including a complete copy of this license with your distribution. If you distribute any portion of the software in compiled or object code form, you may only do so under a license that complies with this license.
+(E) The software is licensed "as-is." You bear the risk of using it. The contributors give no express warranties, guarantees or conditions. You may have additional consumer rights under your local laws which this license cannot change. To the extent permitted under your local laws, the contributors exclude the implied warranties of merchantability, fitness for a particular purpose and non-infringement.
+This product uses JSON-C.
+Copyright (c) 2004, 2005 Metaparadigm Pte Ltd
+Permission is hereby granted, free of charge, to any person obtaining a
+
+        copy of this software and associated documentation files (the "Software"),
+        
+        to deal in the Software without restriction, including without limitation
+        
+        the rights to use, copy, modify, merge, publish, distribute, sublicense,
+        
+        and/or sell copies of the Software, and to permit persons to whom the
+        
+        Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included
+        
+        in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+
+        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+        
+        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+        
+        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+        
+        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+        
+        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+        
+            SOFTWARE.
+This product uses MKV
+Portions based on WebM (VP9) Copyright (c) 2012, The WebM Project authors and Copyright (c) 2010, Google Inc. All rights reserved.
+This product uses materials from FLAC
+Copyright (c) 2002-2009 Josh Coalson
+Copyright (c) 2011-2013 Xiph.Org Foundation
+All rights reserved.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+Xiph Opus
+Copyright 2001-2011 Xiph.Org, Skype Limited, Octasic,
+        Jean-Marc Valin, Timothy B. Terriberry,
+        CSIRO, Gregory Maxwell, Mark Borgerding,
+        Erik de Castro Lopo
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+- Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+- Neither the name of Internet Society, IETF or IETF Trust, nor the names of specific contributors, may be used to endorse or promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+Opus is subject to the royalty-free patent licenses which are specified at:
+Xiph.Org Foundation:
+https://datatracker.ietf.org/ipr/1524/
+Microsoft Corporation:
+https://datatracker.ietf.org/ipr/1914/
+Broadcom Corporation:
+https://datatracker.ietf.org/ipr/1526/
+WebM
+Copyright (c) 2010, Google Inc. All rights reserved.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+Neither the name of Google nor the names of its contributors maybe used to endorse or promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOTLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+Paul Hsieh's pstdint
+Copyright (c) 2005-2016 Paul Hsieh. All rights reserved.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. The name of the author may not be used to endorse or promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+Mark Borgerding's KISS-FFT
+Copyright (c) 2003-2010 Mark Borgerding . All rights reserved.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS ORSERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THEUSE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+SILK
+Copyright (c) 2006-2011, Skype Limited. All rights reserved.
+Redistribution and use in source and binary forms, with or without
+        modification, (subject to the limitations in the disclaimer below)
+        are permitted provided that the following conditions are met:
+- Redistributions of source code must retain the above copyright notice,
+        this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright
+        notice, this list of conditions and the following disclaimer in the
+        documentation and/or other materials provided with the distribution.
+- Neither the name of Skype Limited, nor the names of specific
+        contributors, may be used to endorse or promote products derived from
+        this software without specific prior written permission.
+NO EXPRESS OR IMPLIED LICENSES TO ANY PARTY'S PATENT RIGHTS ARE GRANTED
+        BY THIS LICENSE. THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND
+        CONTRIBUTORS ''AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING,
+        BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+        FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+        COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+        INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+        NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF
+        USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+        ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+        (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+        OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+tinyh264
+Copyright (c) 2014 Sam Leitch. All rights reserved.
+Permission is hereby granted, free of charge, to any pers
+on obtaining a copy of this software and associated documentation files (the "Software
+"), to deal in the Software without restriction, including without limitation the rights to 
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Soft
+ware, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+View additional third party notices
+Navegue
+Xbox consoles
+Jogos Xbox
+Xbox Game Pass
+Acessórios do Xbox
+Recursos
+Notícias do Xbox
+Suporte do Xbox
+Feedback
+Padrões da Comunidade
+Aviso de potenciais convulsões por fotossensibilidade
+Microsoft Store
+Conta Microsoft
+Suporte da Microsoft Store
+Devoluções
+Rastreamento de pedidos
+Para desenvolvedores
+Jogos
+Português (Brasil)
+Ícone de recusa de opções de privacidade
+Suas opções de privacidade
+Ícone de recusa de opções de privacidade
+Suas opções de privacidade
+Privacidade dos Dados de Saúde do Consumidor
+Entre em contato com a Microsoft
+Privacidade e Cookies
+Gerenciar cookies
+Ética e Compliance
+Nota Legal
+Marcas
+Avisos de terceiros
+Sobre os nossos anúncios
+© Microsoft 2025

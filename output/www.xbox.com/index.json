@@ -1,0 +1,746 @@
+{
+  "summary": {
+    "root_url": "https://www.xbox.com",
+    "pages_saved": 146,
+    "output_dir": "output\\www.xbox.com",
+    "elapsed_sec": 124.33,
+    "max_pages": 150,
+    "respect_robots": true,
+    "robots_allow": 0,
+    "robots_disallow": 9,
+    "effective_delay": 0.1,
+    "content_format": "text/plain"
+  },
+  "pages": [
+    {
+      "url": "https://www.xbox.com",
+      "file": "index.txt",
+      "sha256": "500672b8699d8026386abdbe93a76e8f2aef04146ded90dda9e9c53c8838829e"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/?xr=mebarnav",
+      "file": "pt-BR.txt",
+      "sha256": "500672b8699d8026386abdbe93a76e8f2aef04146ded90dda9e9c53c8838829e"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/xbox-game-pass?xr=shellnav",
+      "file": "pt-BR\\xbox-game-pass.txt",
+      "sha256": "04dbdbf23be7bd5ea97500a176c11e4f1b3c940e1f9cdfe2444561b3ff534057"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-game-pass/games?xr=shellnav",
+      "file": "pt-br\\xbox-game-pass\\games.txt",
+      "sha256": "19893db82ffe0191383a5fc8d8c2b093db76b5b58fb79302069890a4587e3a0f"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-game-pass/deals?xr=shellnav",
+      "file": "pt-br\\xbox-game-pass\\deals.txt",
+      "sha256": "eecc549d1b87a4fe7934d4718e9ad2692332cdc7017effc85fcc6e0a19d55251"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/cloud-gaming?xr=shellnav",
+      "file": "pt-BR\\cloud-gaming.txt",
+      "sha256": "9f3ff99d507443fe41e9f75219f2d66f4973678d170125096a57e818c03bb8a9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games?xr=shellnav",
+      "file": "pt-br\\games.txt",
+      "sha256": "1ad6fd8a145996c38afdac2c8de1da1db6373f21d0630859a8edcc1a137c79aa"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/all-games/console?PlayWith=XboxSeriesX%7CS%2CXboxOne&xr=shellnav",
+      "file": "pt-br\\games\\all-games\\console.txt",
+      "sha256": "745d1d2dbaa1d489bf9b6c70b7aac5e27ab7fd9eefff4024bed94048f5a63b7e"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/all-games/pc?PlayWith=PC&xr=shellnav",
+      "file": "pt-br\\games\\all-games\\pc.txt",
+      "sha256": "7ac9e1f5ab1de071be4ed8f915e0075f9d01016b3f465dffce4a014bea4cf665"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/play?xr=shellnav",
+      "file": "pt-br\\play.txt",
+      "sha256": "e5a5fd5ab8e8510ee12f2ce7647ab1b520176b840a116dded64dada4f16f2e51"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/xbox-play-anywhere?xr=shellnav",
+      "file": "pt-br\\games\\xbox-play-anywhere.txt",
+      "sha256": "36308aabfb1c4c3ab147f39fc0c4e4f4f850f4d85ddd452f9fe45fa3d805089e"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/free-to-play?xr=shellnav",
+      "file": "pt-br\\games\\free-to-play.txt",
+      "sha256": "40d65716c737f4bd83a8d961775889f31d626a0905812ba24f722514a8cd5489"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/optimized?xr=shellnav",
+      "file": "pt-br\\games\\optimized.txt",
+      "sha256": "7157bf3e40f060fb1181e0de65be286fd7f7ce07aaf0ee57f89ca6ccdb36670a"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/backward-compatibility?xr=shellnav",
+      "file": "pt-br\\games\\backward-compatibility.txt",
+      "sha256": "f3d290657b61a297e1c603d1e6dfba1808930b244318368d4e454c193220e0ae"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/promotions/sales/sales-and-specials?xr=shellnav",
+      "file": "pt-br\\promotions\\sales\\sales-and-specials.txt",
+      "sha256": "075c77011d9ea4edd0a66be340608e5bee3094b5cfb9d8c0189d775123df3a99"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/redeem?xr=shellnav",
+      "file": "pt-br\\redeem.txt",
+      "sha256": "fbf1be671a1eb4169c3127fac6c630589a9fb6c0f35d7334eae5e4a4b1f03830"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/devices?xr=shellnav",
+      "file": "pt-br\\devices.txt",
+      "sha256": "fba5b94616f4de4c9c8338fcf13603852b950c20cecc05682152e93cef2b3cb5"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/consoles?xr=shellnav",
+      "file": "pt-br\\consoles.txt",
+      "sha256": "d3bdb17fc7fc29ee170422f2be2a305c4050749ea71a124a115d5b8ef8399203"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/consoles/xbox-series-x?xr=shellnav",
+      "file": "pt-br\\consoles\\xbox-series-x.txt",
+      "sha256": "60464ecd46665d691d3efbde914cb541f605a9ac2b200f505cec3d0cc04cd457"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/consoles/xbox-series-s?xr=shellnav",
+      "file": "pt-br\\consoles\\xbox-series-s.txt",
+      "sha256": "c106fc7c822d1bb02ceea503377ce1c666528739bd29b0ebd6463fddaf513739"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/consoles/all-consoles?xr=shellnav",
+      "file": "pt-br\\consoles\\all-consoles.txt",
+      "sha256": "18dcfb65996848b2470669841a0dbb7d55047cb467edc9d297129c87b4fca10b"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/consoles/compare?xr=shellnav",
+      "file": "pt-br\\consoles\\compare.txt",
+      "sha256": "c077290173114eb85235507caddc4cecade6f29a0589433248354b4794997467"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/where-to-buy?xr=shellnav",
+      "file": "pt-br\\where-to-buy.txt",
+      "sha256": "ff0e456274a329c5c0be3e6b7bb6471b091c73fa697c448fbfc6ff2c99824352"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-on-pc?xr=shellnav",
+      "file": "pt-br\\xbox-on-pc.txt",
+      "sha256": "6fe6ec6fc7a8f3e71f7ed17517fa099619683991f35b492d795ddb4594493dc9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-on-handhelds?xr=shellnav",
+      "file": "pt-br\\xbox-on-handhelds.txt",
+      "sha256": "6956b2fad54bf2dfae1e8a76c3fa93bb5b7b8df7fc327978ced75dda00815d50"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-on-mobile?xr=shellnav",
+      "file": "pt-br\\xbox-on-mobile.txt",
+      "sha256": "7f8ca9f496310494cb179d552a6c8e4afc598ea68d2067b8dce2a443d019605f"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-on-tvs?xr=shellnav",
+      "file": "pt-br\\xbox-on-tvs.txt",
+      "sha256": "fad6e29830e48a18b037e1b14164f059eadffee878dc1a30c1478b28d47a259f"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-on-vr-headsets?xr=shellnav",
+      "file": "pt-br\\xbox-on-vr-headsets.txt",
+      "sha256": "0cdeded8faef15e578bd6d170f4dc5d40aebbea4ae0351330343578cc47b12a3"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/accessories?xr=shellnav",
+      "file": "pt-br\\accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/accessories?xr=shellnav#controllers",
+      "file": "pt-br\\accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/accessories?xr=shellnav#headsets",
+      "file": "pt-br\\accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/accessories?xr=shellnav#storage",
+      "file": "pt-br\\accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/accessories?xr=shellnav#mobile",
+      "file": "pt-br\\accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/where-to-buy?xr=shellnav#accessories",
+      "file": "pt-br\\where-to-buy.txt",
+      "sha256": "ff0e456274a329c5c0be3e6b7bb6471b091c73fa697c448fbfc6ff2c99824352"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/play?xr=shellnav",
+      "file": "pt-BR\\play.txt",
+      "sha256": "e17967cc8fc94c3c7288ddfc1c8838e3bcf4bb5e2607fe4ef42cd7bc7a2ed882"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/xbox-game-pass?xr=shellnav",
+      "file": "pt-br\\xbox-game-pass.txt",
+      "sha256": "04dbdbf23be7bd5ea97500a176c11e4f1b3c940e1f9cdfe2444561b3ff534057"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/community/fanfest?xr=shellnav",
+      "file": "pt-br\\community\\fanfest.txt",
+      "sha256": "c391688eba3eb90420bd51b54d401a6f29f23a2561425d4800ddd1dd5577d004"
+    },
+    {
+      "url": "https://www.xbox.com/community/for-everyone?xr=shellnav",
+      "file": "community\\for-everyone.txt",
+      "sha256": "012f6dd5b6c37c47964d9e1d6eb10fe4b1d4231064dde7d41ee68f00ae9e93ff"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/family-hub?xr=shellnav",
+      "file": "pt-BR\\family-hub.txt",
+      "sha256": "c5570aecf7a1cb27c4877dcde4f48739b14eafec625108fe7e36dfcf7377be05"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/apps/family-settings-app?xr=shellnav",
+      "file": "pt-br\\apps\\family-settings-app.txt",
+      "sha256": "0c56ed6c99661dae67f4b3aef9bf108e72c0e0825745ee29bef301cb04a4e9ef"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/community/for-everyone/accessibility?xr=shellnav",
+      "file": "pt-BR\\community\\for-everyone\\accessibility.txt",
+      "sha256": "d4a9fb5573c484d82f0c77198ae02efbc7887204ea1f7cc7bdcdbb33076f84ad"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/legal/community-standards?xr=shellnav",
+      "file": "pt-BR\\legal\\community-standards.txt",
+      "sha256": "994e34ed1c79cf193ba539f14989f2591b9a3d5fb5539a3eb9a014fb5b45b787"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/play/user?xr=shellnav",
+      "file": "pt-br\\play\\user.txt",
+      "sha256": "21e2e58e96b092934d386f13b535357f2b6802e246e86c67b523478e1dba1651"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/wishlist?xr=shellnav",
+      "file": "pt-BR\\wishlist.txt",
+      "sha256": "cc9f552414831b2c0a8adb44c1550eded3f9f7cb08e8d20abf5f3e5fc04b6f84"
+    },
+    {
+      "url": "https://www.xbox.com/",
+      "file": "index.txt",
+      "sha256": "500672b8699d8026386abdbe93a76e8f2aef04146ded90dda9e9c53c8838829e"
+    },
+    {
+      "url": "https://www.xbox.com/pt-br/games/",
+      "file": "pt-br\\games.txt",
+      "sha256": "1ad6fd8a145996c38afdac2c8de1da1db6373f21d0630859a8edcc1a137c79aa"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/cart",
+      "file": "pt-BR\\cart.txt",
+      "sha256": "20a24db12d61fde44e911d536749a7ac18e8ab4036ef6f4b7c7d6e4e36c9a684"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/consoles?xr=footnav",
+      "file": "pt-BR\\consoles.txt",
+      "sha256": "d3bdb17fc7fc29ee170422f2be2a305c4050749ea71a124a115d5b8ef8399203"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/games?xr=footnav",
+      "file": "pt-BR\\games.txt",
+      "sha256": "1ad6fd8a145996c38afdac2c8de1da1db6373f21d0630859a8edcc1a137c79aa"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/xbox-game-pass?xr=footnav",
+      "file": "pt-BR\\xbox-game-pass.txt",
+      "sha256": "04dbdbf23be7bd5ea97500a176c11e4f1b3c940e1f9cdfe2444561b3ff534057"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/accessories?xr=footnav",
+      "file": "pt-BR\\accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/legal/community-standards?xr=footnav",
+      "file": "pt-BR\\legal\\community-standards.txt",
+      "sha256": "994e34ed1c79cf193ba539f14989f2591b9a3d5fb5539a3eb9a014fb5b45b787"
+    },
+    {
+      "url": "https://www.xbox.com/Shell/ChangeLocale",
+      "file": "Shell\\ChangeLocale.txt",
+      "sha256": "3a5a17eac8c304e901861ac52ccdd7a4b88e4a3efb5c12946df505d8bde13cea"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/legal/legal-notices",
+      "file": "pt-BR\\legal\\legal-notices.txt",
+      "sha256": "fa9a9bb717c1e955c276a5ff30ce7d32e9fbc78437bd7f0c2a8554cd718a3555"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/play-day-one",
+      "file": "xbox-game-pass\\play-day-one.txt",
+      "sha256": "164a9d26a673ae55d817143c47aa33c8c930976e5841f345fcd5f724fe51fe3a"
+    },
+    {
+      "url": "https://www.xbox.com/games/ninja-gaiden-4",
+      "file": "games\\ninja-gaiden-4.txt",
+      "sha256": "fcf55c9330a5e24444904da3a921582b07d784b49f405f282b9e57d9710023ff"
+    },
+    {
+      "url": "https://www.xbox.com/games/call-of-duty-black-ops-7",
+      "file": "games\\call-of-duty-black-ops-7.txt",
+      "sha256": "3ef7e97357223390c8bb58dd2633343f12bfad6bd885751bca31eb9386791f32"
+    },
+    {
+      "url": "https://www.xbox.com/games/high-on-life-2",
+      "file": "games\\high-on-life-2.txt",
+      "sha256": "2a4a2ea797adce81c638073c240d9e0403cc8c888eecea75bb9b5d66976bc2b4"
+    },
+    {
+      "url": "https://www.xbox.com/games/keeper",
+      "file": "games\\keeper.txt",
+      "sha256": "4a851521dc3643f09ed3995efb9a2e9075f24d100ba338452f2d6ebc28b4033b"
+    },
+    {
+      "url": "https://www.xbox.com/games/the-outer-worlds-2",
+      "file": "games\\the-outer-worlds-2.txt",
+      "sha256": "6ba152facbd60386d2b06c1ac24796c01479323c7f76fa57cf9bb69fb42ee77a"
+    },
+    {
+      "url": "https://www.xbox.com/games/ea-play",
+      "file": "games\\ea-play.txt",
+      "sha256": "aa45b596110da836eb90d966d6a1e10616b4a530a1bef55e8e8fba4178eae302"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/games#ubisoftconnect_all_all_",
+      "file": "xbox-game-pass\\games.txt",
+      "sha256": "19893db82ffe0191383a5fc8d8c2b093db76b5b58fb79302069890a4587e3a0f"
+    },
+    {
+      "url": "https://www.xbox.com/cloud-gaming",
+      "file": "cloud-gaming.txt",
+      "sha256": "9f3ff99d507443fe41e9f75219f2d66f4973678d170125096a57e818c03bb8a9"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/in-game-benefits",
+      "file": "xbox-game-pass\\in-game-benefits.txt",
+      "sha256": "f2c577345d2b7d4bb6c2593d12983cc079f4fd4e44f2fa289170285025380fd3"
+    },
+    {
+      "url": "https://www.xbox.com/rewards",
+      "file": "rewards.txt",
+      "sha256": "c63832a67ed6882ae6e8349a5ab166d5f8b9a627108df5cf7c99e57f24a0365d"
+    },
+    {
+      "url": "https://www.xbox.com/games/all-games/console?xr=shellnav&Multiplayer=OnlineMultiplayerWithGold",
+      "file": "games\\all-games\\console.txt",
+      "sha256": "745d1d2dbaa1d489bf9b6c70b7aac5e27ab7fd9eefff4024bed94048f5a63b7e"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/deals",
+      "file": "xbox-game-pass\\deals.txt",
+      "sha256": "eecc549d1b87a4fe7934d4718e9ad2692332cdc7017effc85fcc6e0a19d55251"
+    },
+    {
+      "url": "https://www.xbox.com/games/store/game-pass-essential/CFQ7TTC0K5DJ",
+      "file": "games\\store\\game-pass-essential\\CFQ7TTC0K5DJ.txt",
+      "sha256": "5ed868910b17f82687aa3e94205416df9f3205989b8bf798a6ad7d9396d44d74"
+    },
+    {
+      "url": "https://www.xbox.com/legal/subscription-terms",
+      "file": "legal\\subscription-terms.txt",
+      "sha256": "d17909dbb0c6b81377b1542f9b826adee3009b9e9f2ffae0525e7252f07bf7ef"
+    },
+    {
+      "url": "https://www.xbox.com/games/store/game-pass-premium/CFQ7TTC0P85B",
+      "file": "games\\store\\game-pass-premium\\CFQ7TTC0P85B.txt",
+      "sha256": "822a96009f453d0bd04a26929d03c01e73d5095a110b3480847e38a0bcd7661e"
+    },
+    {
+      "url": "https://www.xbox.com/games/store/game-pass-ultimate/CFQ7TTC0KHS0",
+      "file": "games\\store\\game-pass-ultimate\\CFQ7TTC0KHS0.txt",
+      "sha256": "6a56344ad3e753c5784a6c01370ef036fba4d58fa96285f2e9b0399c3b175f51"
+    },
+    {
+      "url": "https://www.xbox.com/games/store/pc-game-pass/CFQ7TTC0KGQ8",
+      "file": "games\\store\\pc-game-pass\\CFQ7TTC0KGQ8.txt",
+      "sha256": "3e05c717bbe356244eeccbff1bcf83e419e9998f9f8582b541c13d926eb9829a"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/compare",
+      "file": "xbox-game-pass\\compare.txt",
+      "sha256": "566c8e95a236dbf0dbac95babddaff034f3fbf98bbbbe4f018541cdac01479aa"
+    },
+    {
+      "url": "https://www.xbox.com/redeem",
+      "file": "redeem.txt",
+      "sha256": "fbf1be671a1eb4169c3127fac6c630589a9fb6c0f35d7334eae5e4a4b1f03830"
+    },
+    {
+      "url": "https://www.xbox.com/regions",
+      "file": "regions.txt",
+      "sha256": "3368c854a70fbbcc6e73198f5fd56016476ccd3e6cc6481aee7557bd9daa5965"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/games?=allgames",
+      "file": "xbox-game-pass\\games.txt",
+      "sha256": "19893db82ffe0191383a5fc8d8c2b093db76b5b58fb79302069890a4587e3a0f"
+    },
+    {
+      "url": "https://www.xbox.com/apps/xbox-app-on-mobile",
+      "file": "apps\\xbox-app-on-mobile.txt",
+      "sha256": "8ed92e289e0e44ec197cb3c1605f15b318511172e1b73459d5b4db7984690c09"
+    },
+    {
+      "url": "https://www.xbox.com/apps/xbox-app-on-pc",
+      "file": "apps\\xbox-app-on-pc.txt",
+      "sha256": "10abe0dd4ef84edff4fd88b96dfee8f38f4eb5a8fb398f3c41b1c7e8092fc537"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass/games",
+      "file": "xbox-game-pass\\games.txt",
+      "sha256": "19893db82ffe0191383a5fc8d8c2b093db76b5b58fb79302069890a4587e3a0f"
+    },
+    {
+      "url": "https://www.xbox.com/gamepass-faq",
+      "file": "gamepass-faq.txt",
+      "sha256": "6cbb36e1950a9f85fb78564bb97d43a6ff924f3e671806c9204cbf16b5a477c3"
+    },
+    {
+      "url": "https://www.xbox.com/cloud-gaming-faq",
+      "file": "cloud-gaming-faq.txt",
+      "sha256": "6cbb36e1950a9f85fb78564bb97d43a6ff924f3e671806c9204cbf16b5a477c3"
+    },
+    {
+      "url": "https://www.xbox.com/play",
+      "file": "play.txt",
+      "sha256": "72e822c55867960b304945405db458dc6a0f866a081e648be6ff1b417af34d90"
+    },
+    {
+      "url": "https://www.xbox.com/cloud-devices",
+      "file": "cloud-devices.txt",
+      "sha256": "6cbb36e1950a9f85fb78564bb97d43a6ff924f3e671806c9204cbf16b5a477c3"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass#join",
+      "file": "xbox-game-pass.txt",
+      "sha256": "07b7aa92f60363806382b83c1cb9191101cd1c57336e683038962df5eeef015d"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/regions",
+      "file": "pt-BR\\regions.txt",
+      "sha256": "3368c854a70fbbcc6e73198f5fd56016476ccd3e6cc6481aee7557bd9daa5965"
+    },
+    {
+      "url": "https://www.xbox.com/play/gallery/buy-and-stream",
+      "file": "play\\gallery\\buy-and-stream.txt",
+      "sha256": "d601b95c7b7500636a7e71560730de3ec0563c1b72ff1737bd6b3fedeb4c855b"
+    },
+    {
+      "url": "https://www.xbox.com/consoles",
+      "file": "consoles.txt",
+      "sha256": "d3bdb17fc7fc29ee170422f2be2a305c4050749ea71a124a115d5b8ef8399203"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-on-tvs",
+      "file": "xbox-on-tvs.txt",
+      "sha256": "fad6e29830e48a18b037e1b14164f059eadffee878dc1a30c1478b28d47a259f"
+    },
+    {
+      "url": "https://www.xbox.com/xbox-game-pass",
+      "file": "xbox-game-pass.txt",
+      "sha256": "07b7aa92f60363806382b83c1cb9191101cd1c57336e683038962df5eeef015d"
+    },
+    {
+      "url": "https://www.xbox.com/accessories#mobile",
+      "file": "accessories.txt",
+      "sha256": "666520f7001395fcaa5a3fb286660b9eff43743fca58d677514fa77764f507c9"
+    },
+    {
+      "url": "https://www.xbox.com/regions#xboxgamepass",
+      "file": "regions.txt",
+      "sha256": "3368c854a70fbbcc6e73198f5fd56016476ccd3e6cc6481aee7557bd9daa5965"
+    },
+    {
+      "url": "https://www.xbox.com/games/all-games?cat=onsale",
+      "file": "games\\all-games.txt",
+      "sha256": "31eefc5cec3f9916c27f1ca004799d08c72fbbe6e2ef73a4a6d58d9563c5574f"
+    },
+    {
+      "url": "https://www.xbox.com/wishlist",
+      "file": "wishlist.txt",
+      "sha256": "cc9f552414831b2c0a8adb44c1550eded3f9f7cb08e8d20abf5f3e5fc04b6f84"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/games/browse/DynamicChannel.newgames",
+      "file": "pt-BR\\games\\browse\\DynamicChannel.newgames.txt",
+      "sha256": "5aaee6d5d9c1da56337166ec8ed7b65f3c2fa50e10ec3be46ed128efb2d33545"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/call-of-duty-black-ops-7-beta-aberto/9PHN10S19030/0010/9WLH0J68SRJ8",
+      "file": "pt-BR\\games\\store\\call-of-duty-black-ops-7-beta-aberto\\9PHN10S19030\\0010\\9WLH0J68SRJ8.txt",
+      "sha256": "8c3dacbf3c02d5d107799f8859c812b75eb5f83727cd31b38f9da2149dd4b475"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/arcade-archives-2-gee-bee/9NH7SBX96XW3/0010/B0KK52DWL6FB",
+      "file": "pt-BR\\games\\store\\arcade-archives-2-gee-bee\\9NH7SBX96XW3\\0010\\B0KK52DWL6FB.txt",
+      "sha256": "b312c836529cb55db1bb7a75e4ee006dcd40a020d852bf5118366f492a38075c"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/buildest-xbox-series-xs/9PBNV0TVG04Z/0010/9SPZZBG1GLZQ",
+      "file": "pt-BR\\games\\store\\buildest-xbox-series-xs\\9PBNV0TVG04Z\\0010\\9SPZZBG1GLZQ.txt",
+      "sha256": "ee2606c2c51a5dd107f870b01f7b2c41885999a710b5af99afefedf1d39e53ba"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/buildest/9NFGNSNS4KZH/0010/9ZFQQDZ21VW2",
+      "file": "pt-BR\\games\\store\\buildest\\9NFGNSNS4KZH\\0010\\9ZFQQDZ21VW2.txt",
+      "sha256": "911748e0e439408186560500ec8d526de495ca04fc070ab3d77c2b78d69cf710"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/notice-me-leena-senpai/9MZGBT7SHKL4/0010/9S7T6L4VJDZ2",
+      "file": "pt-BR\\games\\store\\notice-me-leena-senpai\\9MZGBT7SHKL4\\0010\\9S7T6L4VJDZ2.txt",
+      "sha256": "2c2c3a633519a35a7aa63f6db19713b6fd82d65666fcba713cb9eec48354900c"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/tiny-archer/9MSWVH9Z1SFH/0010/9PLMVM8LDX1C",
+      "file": "pt-BR\\games\\store\\tiny-archer\\9MSWVH9Z1SFH\\0010\\9PLMVM8LDX1C.txt",
+      "sha256": "aee98895a0dafea5ae10dd61707841614275b8720e0d23fba879240a6264e6c3"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/computerhead-trilogy/9MTCG1TZ3VQD/0010/B0G7GFLHBM7X",
+      "file": "pt-BR\\games\\store\\computerhead-trilogy\\9MTCG1TZ3VQD\\0010\\B0G7GFLHBM7X.txt",
+      "sha256": "5fd5eee7b3fa384ce2f699e1463fbf0864e25fb15a0b5ed20253bd79d356f0a5"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/tiny-archer-xbox-one/9PG0CBG4P3JQ/0010/B1PQT0HN7DNX",
+      "file": "pt-BR\\games\\store\\tiny-archer-xbox-one\\9PG0CBG4P3JQ\\0010\\B1PQT0HN7DNX.txt",
+      "sha256": "051ee7614e4303d663c4566bdbad9b1dd60c7b5f01548df6e2ed31110778a310"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/tiny-archer-windows/9NBMLR938QG0/0010/9PKTS1Z0K0QX",
+      "file": "pt-BR\\games\\store\\tiny-archer-windows\\9NBMLR938QG0\\0010\\9PKTS1Z0K0QX.txt",
+      "sha256": "1a97f5ac30d9296193219f3b8563e92bbd6f57a6056509ab348dbf575601f493"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/detective-agency-gray-tie-collectors-edition/9N41J4WQS1GN/0010/B0Q7KDL2V6C7",
+      "file": "pt-BR\\games\\store\\detective-agency-gray-tie-collectors-edition\\9N41J4WQS1GN\\0010\\B0Q7KDL2V6C7.txt",
+      "sha256": "773f294eface5e1e86e920d2fd5edccc7c42bbaff2185d03a563276c27b4c1ca"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/sky-feathers-moves-double-game-pack/9NHLHJJ10QC5/0010/B3H8DWCT8FLB",
+      "file": "pt-BR\\games\\store\\sky-feathers-moves-double-game-pack\\9NHLHJJ10QC5\\0010\\B3H8DWCT8FLB.txt",
+      "sha256": "627c79744815e2a8d021fa7f9fdf1d07a0197ba0e9b025209b78662893b051fd"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/solstice-chronicles-mia/9MVGWVBGB46W/0010/9W9CVBGVTJKD",
+      "file": "pt-BR\\games\\store\\solstice-chronicles-mia\\9MVGWVBGB46W\\0010\\9W9CVBGVTJKD.txt",
+      "sha256": "a925fe29251b94d43a9ea048e7b303266b1c4cba186da874f2c90af86fef30c6"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/lego-party/9PHH78ZGBF96/0010/B3NPHF7G219V",
+      "file": "pt-BR\\games\\store\\lego-party\\9PHH78ZGBF96\\0010\\B3NPHF7G219V.txt",
+      "sha256": "79813a672d4b89f2fc885fc9ccb490150074a99aa93e32c672ab139496a369fb"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/echoes-of-the-plum-grove/9NFC9ZQ4R6J1/0010/B49VD6W7ZC8L",
+      "file": "pt-BR\\games\\store\\echoes-of-the-plum-grove\\9NFC9ZQ4R6J1\\0010\\B49VD6W7ZC8L.txt",
+      "sha256": "4ada3ac9fea140ce10d5e8727f76774005a1f342fcdd3bac78799a67d802f27a"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/alien-rogue-incursion-evolved-edition/9NQTZL9FRRBD/0010/9QPPHST2D46X",
+      "file": "pt-BR\\games\\store\\alien-rogue-incursion-evolved-edition\\9NQTZL9FRRBD\\0010\\9QPPHST2D46X.txt",
+      "sha256": "970a7dadd98217ffb9dc12c1d1088ce0cfe9dcc6588231ebbbace17b12cbb000"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/alien-rogue-incursion-evolved-edition-deluxe/9PLQVKNZ09WP/0010/9P20VDR4SRKC",
+      "file": "pt-BR\\games\\store\\alien-rogue-incursion-evolved-edition-deluxe\\9PLQVKNZ09WP\\0010\\9P20VDR4SRKC.txt",
+      "sha256": "4f103a32bd8cb340de4a7ca2a6c38d5228f8b746488a4cbd35d2036a5ec3c5af"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/train-sim-world-6-standard-edition/9PJJ15JR1ZWK/0010/9WSTPZ11BD76",
+      "file": "pt-BR\\games\\store\\train-sim-world-6-standard-edition\\9PJJ15JR1ZWK\\0010\\9WSTPZ11BD76.txt",
+      "sha256": "aa5534d361a2869a08d942739819fbafaf5c044cca05663b60c863f2ed0ea3f0"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/train-sim-world-6-free-starter-pack/9NXQZV7GX1QZ/0010/B3WMZ9JBCFGK",
+      "file": "pt-BR\\games\\store\\train-sim-world-6-free-starter-pack\\9NXQZV7GX1QZ\\0010\\B3WMZ9JBCFGK.txt",
+      "sha256": "a9e87f14b8bd45681e2bdcef3e6ad59a03b8439ff3c8f81e1f7a4bc9677a7e6b"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/pacote-de-herois-de-tartarugas-ninja-o-destino-de-splinter/9N1R163FSPKK/0010/9XR0GT7NLNNP",
+      "file": "pt-BR\\games\\store\\pacote-de-herois-de-tartarugas-ninja-o-destino-de-splinter\\9N1R163FSPKK\\0010\\9XR0GT7NLNNP.txt",
+      "sha256": "3bdf44c249fcb42386870ef69da3a2b1972df88d4992bc74a6986b19c189fc45"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/train-sim-world-6-thomas-friends-edition/9P6FV9K6DMH9/0010/B03B2F649XPJ",
+      "file": "pt-BR\\games\\store\\train-sim-world-6-thomas-friends-edition\\9P6FV9K6DMH9\\0010\\B03B2F649XPJ.txt",
+      "sha256": "59735af5e0beea1d0510af0975aecc729626403e8431fea07efd1722f2ec3e34"
+    },
+    {
+      "url": "https://www.xbox.com/pt-BR/games/browse/DynamicChannel.TopPaidGames",
+      "file": "pt-BR\\games\\browse\\DynamicChannel.TopPaidGames.txt",
+      "sha256": "f5c4a75205c07411261d2521e549a8e80792e25b1aa98ae8d59f19650f22f981"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/minecraft-java-bedrock-edition-for-pc/9NXP44L49SHJ/0010/9QGMCR6T61BH",
+      "file": "pt-BR\\games\\store\\minecraft-java-bedrock-edition-for-pc\\9NXP44L49SHJ\\0010\\9QGMCR6T61BH.txt",
+      "sha256": "361e82fc4ace2dc27b988d7e3f6a08ffb13cb77cd6114324d45b15594f7329c6"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/hollow-knight-silksong/9N116V0599HB/0010/9Z2D5R114M6R",
+      "file": "pt-BR\\games\\store\\hollow-knight-silksong\\9N116V0599HB\\0010\\9Z2D5R114M6R.txt",
+      "sha256": "564cc359f484096ccab4b7a59d02d33f00bb9a69257e0358cc57585e274df23f"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/borderlands-4/9MX6HKF5647G/0010/9WBXKDVVJJ17",
+      "file": "pt-BR\\games\\store\\borderlands-4\\9MX6HKF5647G\\0010\\9WBXKDVVJJ17.txt",
+      "sha256": "bad68ccb619ea68efaa03c6cc2450ecba8953ad941b5161562b49bbe3f38188c"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/dying-light-the-beast/9P7ZG9MQKKLN/0010/9XDPHFJN08TD",
+      "file": "pt-BR\\games\\store\\dying-light-the-beast\\9P7ZG9MQKKLN\\0010\\9XDPHFJN08TD.txt",
+      "sha256": "bc4c77a6b3d6fe0485d8294bf1bae20d59c3a52464e25fe0c1f6b2dae262a35c"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/edicao-standard-do-ea-sports-fc-26-para-xbox-one-e-xbox-series-xs/9MXZBTLG26VX/0010/9WS5W4T64CQG",
+      "file": "pt-BR\\games\\store\\edicao-standard-do-ea-sports-fc-26-para-xbox-one-e-xbox-series-xs\\9MXZBTLG26VX\\0010\\9WS5W4T64CQG.txt",
+      "sha256": "ad40dfd0a6474d3f923dec82a9c2735bdbe994dcd9ec371acf16c86d4fb5cb51"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/ea-sports-madden-nfl-26/9NVD16NP4J8T/0010/9P544XKCCQZP",
+      "file": "pt-BR\\games\\store\\ea-sports-madden-nfl-26\\9NVD16NP4J8T\\0010\\9P544XKCCQZP.txt",
+      "sha256": "4d36554bbc669f0a6ddd900ce4f346ec252b792854d52e90062cebf25b22c19e"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/jump-space-game-preview/9P95Q2BL6GS4/0010/B097T22ZKZTK",
+      "file": "pt-BR\\games\\store\\jump-space-game-preview\\9P95Q2BL6GS4\\0010\\B097T22ZKZTK.txt",
+      "sha256": "c0660ee387b7b8f33e3a22fa3108523f18c9bd40cb7ff55927a21b6e2af7c650"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/helldivers-2/9P3PT7PQJD0M/0010/9WLXNM34V5W1",
+      "file": "pt-BR\\games\\store\\helldivers-2\\9P3PT7PQJD0M\\0010\\9WLXNM34V5W1.txt",
+      "sha256": "698d44551546db1694445b534c8eda0dca8b2e9dfc74c44c5d1e3ec30c6b0b5f"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/nba-2k26-edicao-standard/9PJ2RVRC0L1X/0010/B4QB2S801N8P",
+      "file": "pt-BR\\games\\store\\nba-2k26-edicao-standard\\9PJ2RVRC0L1X\\0010\\B4QB2S801N8P.txt",
+      "sha256": "673f48a1a78ccdf5d756f7a206b7fdb6e89dfa0feff08dc72013cfbf0e99e754"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/dying-light-the-beast-deluxe-edition/9P7DBQ4GP5X0/0010/9RGLQJ6PP8N1",
+      "file": "pt-BR\\games\\store\\dying-light-the-beast-deluxe-edition\\9P7DBQ4GP5X0\\0010\\9RGLQJ6PP8N1.txt",
+      "sha256": "66a8b3c0887c44725b0d6bf158697781b78f7199b0977d73c469bb541da60434"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/ea-sports-college-football-26/9NLKS78C4F3Z/0010/B4ZBM9VMPQ8V",
+      "file": "pt-BR\\games\\store\\ea-sports-college-football-26\\9NLKS78C4F3Z\\0010\\B4ZBM9VMPQ8V.txt",
+      "sha256": "f16f6338f966fc3d0cfab1d9e6ac6412b82da7738282f53760743fc77585d6b4"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/hogwarts-legacy-edicao-digital-deluxe/9MW10GX140N1/0010/B1VXR6TZ3CZX",
+      "file": "pt-BR\\games\\store\\hogwarts-legacy-edicao-digital-deluxe\\9MW10GX140N1\\0010\\B1VXR6TZ3CZX.txt",
+      "sha256": "f3fbea5141d0fad2e91352a6281b1f9192cfc76d45671b802fe673781d5821ea"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/skate-pacote-de-fundacao/9NF9K6XQ5VPR/0010/B4RLMH926SF5",
+      "file": "pt-BR\\games\\store\\skate-pacote-de-fundacao\\9NF9K6XQ5VPR\\0010\\B4RLMH926SF5.txt",
+      "sha256": "7b412d9284087fe694e15f72f5f7fc538ae7ea4b078d2711a882a983b37d421b"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/scootx/9NLBLDJ17S5W/0010/9QF627RXQXGC",
+      "file": "pt-BR\\games\\store\\scootx\\9NLBLDJ17S5W\\0010\\9QF627RXQXGC.txt",
+      "sha256": "6a98739e77a64107bedc496e70d3bcf611538ab1b90b8a49e350c587179b1d81"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/red-dead-redemption-2/9N2ZDN7NWQKV/0010/9ZXVTCKPB7NG",
+      "file": "pt-BR\\games\\store\\red-dead-redemption-2\\9N2ZDN7NWQKV\\0010\\9ZXVTCKPB7NG.txt",
+      "sha256": "de9b8e57d97932ea1406c7f87827ae4435f122f29d5dac93de2fa2dc5fdc446d"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/red-dead-redemption-2-edicao-definitiva/9PH339L3Z99C/0010/9P8238THB8R1",
+      "file": "pt-BR\\games\\store\\red-dead-redemption-2-edicao-definitiva\\9PH339L3Z99C\\0010\\9P8238THB8R1.txt",
+      "sha256": "3942415877f19ae734471eb449dc228692a310442bef754ad58a9a0f49fd7252"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/minecraft/9MVXMVT8ZKWC/0010/B4ZNQQ103T5B",
+      "file": "pt-BR\\games\\store\\minecraft\\9MVXMVT8ZKWC\\0010\\B4ZNQQ103T5B.txt",
+      "sha256": "3e6ad6c1cfce92708d1a7b8bd32bf80472bbb8b0085cc41f0ee7f20d23d09d4e"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/minecraft-deluxe-collection-para-pc/9NQGKTXR9BZF/0010/9TRTFN3HVXXM",
+      "file": "pt-BR\\games\\store\\minecraft-deluxe-collection-para-pc\\9NQGKTXR9BZF\\0010\\9TRTFN3HVXXM.txt",
+      "sha256": "7dac37cc321678676004910226bc4f179519e867ccd0eebb527aa10e82b0b4e0"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/cyberpunk-2077/BX3M8L83BBRW/0001/B13CL55J1FM5",
+      "file": "pt-BR\\games\\store\\cyberpunk-2077\\BX3M8L83BBRW\\0001\\B13CL55J1FM5.txt",
+      "sha256": "038d375f6ce8bf988ba2a8772eea79337ebd8dba2da3c9556ad6d1497cabc6d7"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/batman-arkham-collection/C4H36B87SVL1/0001/9PMN5L9KG3T4",
+      "file": "pt-BR\\games\\store\\batman-arkham-collection\\C4H36B87SVL1\\0001\\9PMN5L9KG3T4.txt",
+      "sha256": "14d32be71c90a25ba1760e6765ae74e8133b8b599208b5a1cf647b2aea4d091a"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/phasmophobia-previa-do-jogo/9N6D60SBZN05/0010/9P4B4LNSDZH8",
+      "file": "pt-BR\\games\\store\\phasmophobia-previa-do-jogo\\9N6D60SBZN05\\0010\\9P4B4LNSDZH8.txt",
+      "sha256": "802cb4bc58b335bce1c0f16462820e84a5a8e9fca33852bf8ccb59c82aba72b1"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/hollow-knight-edicao-coracao-vazio/9MW9469V91LM/0010/B501B6FZ8W0M",
+      "file": "pt-BR\\games\\store\\hollow-knight-edicao-coracao-vazio\\9MW9469V91LM\\0010\\B501B6FZ8W0M.txt",
+      "sha256": "ac4724cff7cdc6c980e3ff568a338e79c4a2d8150097f3b64954ac952f443dec"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/silent-hill-f/9N5NFRQV2HQQ/0010/9S5V6M9CPF0C",
+      "file": "pt-BR\\games\\store\\silent-hill-f\\9N5NFRQV2HQQ\\0010\\9S5V6M9CPF0C.txt",
+      "sha256": "75a0c2e80e5e7a779ba3c85aa27c3906ba8a52b333dfdaebf2c7a5c475172989"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/nhl-26-standard-edition-para-xbox-series-xs/9N5KC05F95XM/0010/9WNF2CQD9DRC",
+      "file": "pt-BR\\games\\store\\nhl-26-standard-edition-para-xbox-series-xs\\9N5KC05F95XM\\0010\\9WNF2CQD9DRC.txt",
+      "sha256": "837d64926d0d47f83060829671e4331b08f0835d68d6489fa1f50e368ee236ff"
+    },
+    {
+      "url": "http://www.xbox.com/pt-BR/games/store/skate-pacote-deluxe-de-fundacao/9N1P5QVNQVJM/0010/9XTHKZNL9KMP",
+      "file": "pt-BR\\games\\store\\skate-pacote-deluxe-de-fundacao\\9N1P5QVNQVJM\\0010\\9XTHKZNL9KMP.txt",
+      "sha256": "761b00de523580c9da62a38cba66a571f989c76f3a4efd3ee781f4bb84d2232e"
+    },
+    {
+      "url": "https://www.xbox.com/games/xbox-play-anywhere",
+      "file": "games\\xbox-play-anywhere.txt",
+      "sha256": "36308aabfb1c4c3ab147f39fc0c4e4f4f850f4d85ddd452f9fe45fa3d805089e"
+    },
+    {
+      "url": "https://www.xbox.com/play/games/halo-the-master-chief-collection/9MT8PTGVHX2P",
+      "file": "play\\games\\halo-the-master-chief-collection\\9MT8PTGVHX2P.txt",
+      "sha256": "8dad68d9cf445cfe17ae307e360e32aacc226396db8dae520fa97ef83b8dcc41"
+    },
+    {
+      "url": "https://www.xbox.com/play/games/ghostwire-tokyo/9PKP39CL0C8D",
+      "file": "play\\games\\ghostwire-tokyo\\9PKP39CL0C8D.txt",
+      "sha256": "d3b657baa5cefccef16b9b7501c9d443fbe687636e9cc66308bb16f6e9a0f573"
+    },
+    {
+      "url": "https://www.xbox.com/play/games/dead-island-2/C3L4J3H7H12R",
+      "file": "play\\games\\dead-island-2\\C3L4J3H7H12R.txt",
+      "sha256": "364d9f2a83b9dada5b1d58a9f351c3e15912ff23a28856f36156ab7fd6bd0d75"
+    },
+    {
+      "url": "https://www.xbox.com/play/games/tom-clancy%E2%80%99s-ghost-recon-wildlands---standard-edit/C2N9CS4FS1QR",
+      "file": "play\\games\\tom-clancy-E2-80-99s-ghost-recon-wildlands---standard-edit\\C2N9CS4FS1QR.txt",
+      "sha256": "92e07fc7d0a10ca9c30a34cb5f2b3ab09682c8f358d21dd99d4f96b48746b022"
+    },
+    {
+      "url": "https://www.xbox.com/play/games/assassin's-creed-origins/BZGJRJC1FGF3",
+      "file": "play\\games\\assassin-s-creed-origins\\BZGJRJC1FGF3.txt",
+      "sha256": "0d22a5614a47a08d63c2a6bcc640030f668932dc149c738beee383e469c7e133"
+    }
+  ]
+}
